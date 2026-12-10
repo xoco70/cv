@@ -1,1091 +1,421 @@
 <!DOCTYPE html>
-<html lang="fr-FR"
-    class="csstransforms csstransforms3d csstransitions webkit chrome mac js js_active  vc_desktop  vc_transform  vc_transform "
-    style="overflow: hidden;">
-
+<html lang="fr">
 <head>
-    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
-
-    <!--[if IE]>
-    <meta http-equiv="X-UA-Compatible" content="IE=edge"><![endif]-->
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Julien Cappiello - CTO / Backend / AWS / DevOps</title>
-
-    <link rel="stylesheet" href="./assets/styles/language-selector.css" type="text/css" media="all">
-    <link rel="shortcut icon" href="./assets/images/favicon/favico.png" type="image/x-icon">
-    <link href="./assets/images/favicon/apple-touch-icon-144.png" rel="apple-touch-icon-precomposed" sizes="144x144">
-    <link href="./assets/images/favicon/apple-touch-icon-72.png" rel="apple-touch-icon-precomposed" sizes="72x72">
-    <link href="./assets/images/favicon/apple-touch-icon-57.png" rel="apple-touch-icon-precomposed">
-    <style>
-        body {
-            background-image: url('./assets/images/background21.jpg') !important;
-            background-color: #031634;
-        }
-    </style>
-    <title>Julien Cappiello - Backend / DevOps</title>
-
-    <link rel="dns-prefetch" href="https://fonts.googleapis.com/">
-    <link rel="dns-prefetch" href="https://s.w.org/">
-    <link rel="stylesheet" id="fontawesome-css" href="./assets/styles/font-awesome.min.css" type="text/css" media="all">
-    <link rel="stylesheet" id="mg-custom-css-css" href="./assets/styles/custom.css" type="text/css" media="all">
-    <link rel="stylesheet" id="reset-css" href="./assets/styles/bootstrap.min.css" type="text/css" media="screen">
-    <link rel="stylesheet" id="nivo-lightbox-css" href="./assets/styles/default.css" type="text/css" media="screen">
-    <link rel="stylesheet" id="nivo-lightbox1-css" href="./assets/styles/animate.css" type="text/css" media="screen">
-    <link rel="stylesheet" id="customs-css" href="./assets/styles/customs.css" type="text/css" media="screen">
-    <link rel="stylesheet" id="styles-css" href="./assets/styles/styles(1).css" type="text/css" media="screen">
-    <link rel="stylesheet" id="mytheme-opensans-css" href="./assets/styles/css.css" type="text/css" media="all">
-    <script type="text/javascript" src="./assets/js/jquery.js"></script>
-    <script type="text/javascript" src="./assets/js/jquery-migrate.min.js"></script>
-    <script type="text/javascript" src="./assets/js/jquery.cookie.js"></script>
-    <link rel="wlwmanifest" type="application/wlwmanifest+xml" href="./assets/xml/wlwmanifest.xml">
-    <link rel="shortlink" href="https://julien.cappiello.fr/">
-    <link rel="alternate" type="application/json+oembed" href="./assets/xml/embed.json">
-    <link rel="alternate" type="text/xml+oembed" href="./assets/xml/embed2.json">
-    <style type="text/css">
-        .recentcomments a {
-            display: inline !important;
-            padding: 0 !important;
-            margin: 0 !important;
-        }
-    </style>
-
-    <link rel="canonical" href="https://julien.cappiello.fr/">
-    <noscript>&amp;lt;style type="text/css"&amp;gt; .wpb_animate_when_almost_visible { opacity: 1;
-        }&amp;lt;/style&amp;gt;</noscript>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Julien Cappiello — Ingénieur backend & IA, en télétravail depuis Perpignan</title>
+<meta name="description" content="Ingénieur backend & IA et lead technique : 20 ans de développement entre Paris, Mexico et Montpellier. NestJS, Python, Laravel, DevOps, LLM. Basé à Perpignan, en télétravail complet.">
+<link rel="canonical" href="https://julien.cappiello.fr/">
+<meta property="og:type" content="profile">
+<meta property="og:title" content="Julien Cappiello — Ingénieur backend & IA">
+<meta property="og:description" content="20 ans de code entre Paris, Mexico et Montpellier. Aujourd'hui en télétravail complet depuis Perpignan, au pied du Canigó.">
+<meta property="og:url" content="https://julien.cappiello.fr/">
+<meta property="og:image" content="https://julien.cappiello.fr/assets/img/og.jpg">
+<meta property="og:locale" content="fr_FR">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#fcfcf9">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,300..900&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Julien Cappiello",
+  "jobTitle": "Ingénieur backend & IA",
+  "url": "https://julien.cappiello.fr/",
+  "email": "mailto:julien@cappiello.fr",
+  "image": "https://julien.cappiello.fr/assets/img/julien-cappiello.webp",
+  "address": {"@type": "PostalAddress", "addressLocality": "Perpignan", "addressRegion": "Pyrénées-Orientales", "addressCountry": "FR"},
+  "alumniOf": [{"@type": "CollegeOrUniversity", "name": "ESIEA"}, {"@type": "CollegeOrUniversity", "name": "Muséum national d'Histoire naturelle"}],
+  "knowsLanguage": ["fr", "es", "en", "ca"],
+  "knowsAbout": ["NestJS", "Python", "FastAPI", "Laravel", "LLM", "Fine-tuning", "Kubernetes", "AWS", "DevOps"],
+  "sameAs": ["https://github.com/xoco70", "https://www.linkedin.com/in/julien-cappiello-9ba6661"]
+}
+</script>
 </head>
+<body>
 
-<body
-    class="home page-template page-template-frontpage page-template-frontpage-php page page-id-7237 wpb-js-composer js-comp-ver-5.0.1 vc_responsive mg_new_loader"
-    data-spy="scroll">
+<a class="skip" href="#profil">Aller au contenu</a>
 
-    <section id="content-body" class="vt_animate container animated">
-        <div class="row introclass" id="front-page-main">
-            <!--
-              <div id="lang_sel_footer">
-                      <ul>
-                          <li><a href="http://julien.cappiello.fr/" class="lang_sel_sel"><img src="http://julien.cappiello.fr/wp-content/plugins/sitepress-multilingual-cms/res/flags/en.png" alt="English" class="iclflag" title="English">&nbsp;</a></li>
-                          <li><a href="http://julien.cappiello.fr/fr/"><img src="http://julien.cappiello.fr/wp-content/plugins/sitepress-multilingual-cms/res/flags/fr.png" alt="Français" class="iclflag" title="Français">&nbsp;</a></li>
-                          <li><a href="http://julien.cappiello.fr/es/"><img src="http://julien.cappiello.fr/wp-content/plugins/sitepress-multilingual-cms/res/flags/es.png" alt="Español" class="iclflag" title="Español">&nbsp;</a></li>
-                      </ul>
-              </div>
-          -->
-            <!-- Header Colors -->
-            <div class="col-lg-10 col-lg-offset-1 col-xs-12 clearfix top-colors">
-                <div class="top-color top-color1"></div>
-                <div class="top-color top-color2"></div>
-                <div class="top-color top-color3"></div>
-                <div class="top-color top-color1"></div>
-                <div class="top-color top-color2"></div>
-            </div>
-            <!-- /Header Colors -->
+<header class="bar">
+  <a class="bar__name" href="#top"><span class="gr" aria-hidden="true"></span>Julien Cappiello</a>
+  <nav aria-label="Sections">
+    <a href="#profil">Profil</a>
+    <a href="#itineraire">Itinéraire</a>
+    <a href="#sac">Compétences</a>
+    <a href="#boucles">Projets</a>
+    <a href="#refuges">Formation</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
 
-            <!-- Beginning of Content -->
-            <div class="col-lg-10 col-lg-offset-1 col-xs-12 resume-container">
+<section class="hero" id="top">
+  <div class="map" aria-hidden="true">
+    <img class="map__relief" src="assets/map/relief.webp" alt="" width="800" height="500">
+    <img class="map__contours" src="assets/map/contours.svg" alt="" width="1600" height="1000">
+    <svg class="map__overlay" viewBox="0 0 1600 1000" preserveAspectRatio="xMidYMid slice">
+<g class="ov-grid"><line x1="100" y1="0" x2="100" y2="1000"/><line x1="200" y1="0" x2="200" y2="1000"/><line x1="300" y1="0" x2="300" y2="1000"/><line x1="400" y1="0" x2="400" y2="1000"/><line x1="500" y1="0" x2="500" y2="1000"/><line x1="600" y1="0" x2="600" y2="1000"/><line x1="700" y1="0" x2="700" y2="1000"/><line x1="800" y1="0" x2="800" y2="1000"/><line x1="900" y1="0" x2="900" y2="1000"/><line x1="1000" y1="0" x2="1000" y2="1000"/><line x1="1100" y1="0" x2="1100" y2="1000"/><line x1="1200" y1="0" x2="1200" y2="1000"/><line x1="1300" y1="0" x2="1300" y2="1000"/><line x1="1400" y1="0" x2="1400" y2="1000"/><line x1="1500" y1="0" x2="1500" y2="1000"/><line x1="0" y1="100" x2="1600" y2="100"/><line x1="0" y1="200" x2="1600" y2="200"/><line x1="0" y1="300" x2="1600" y2="300"/><line x1="0" y1="400" x2="1600" y2="400"/><line x1="0" y1="500" x2="1600" y2="500"/><line x1="0" y1="600" x2="1600" y2="600"/><line x1="0" y1="700" x2="1600" y2="700"/><line x1="0" y1="800" x2="1600" y2="800"/><line x1="0" y1="900" x2="1600" y2="900"/></g>
+<g class="ov-streams"><path d="M1180 300l4.5-4.7 8.9-9.3 6.2-8.9 3.3-8.2 1.2-22-0.7-35.8 2.5-31 5.8-26.3 2.8-20.1-0.1-14 1.9-23.9 4-33.7 1.1-22.8-1.9-11.8-3.7-11.2-5.5-10.5-2.8-5.2"/><path d="M1400 520l8.6-2.5 17.3-4.9 19.5-2.1 21.8 0.7 23.3-3.2 24.8-7.2 19.9-7.5 14.9-8 17.8-5.8 20.5-3.9 10.3-1.9"/><path d="M760 600l10.7 16.7 21.5 33.5 13.4 22.6 5.3 11.8 3.3 11.8 1.4 11.9 0.1 16.3-1.3 20.8-3 21.1-4.9 21.3-0.6 17.8 3.5 14.4-1.5 11.5-6.7 8.6-4.4 9.2-2.1 9.6-6 10.1-10 10.8-3.3 12.8 3.1 14.9-1 14.9-5.3 14.7-3.2 13.2-1 11.6 0.3 9.7 1.5 7.6-0.9 7.9-3.2 7.9-1.5 4"/></g>
+<ellipse class="ov-lake" cx="1247.0" cy="276.0" rx="13" ry="7" transform="rotate(-20 1247.0 276.0)"/>
+<text class="ov-cz" transform="translate(352 688) rotate(-4)" text-anchor="middle" dy="4">2000</text><text class="ov-cz" transform="translate(840 714) rotate(10)" text-anchor="middle" dy="4">1500</text><text class="ov-cz" transform="translate(582 560) rotate(-31)" text-anchor="middle" dy="4">2250</text><text class="ov-cz" transform="translate(641 88) rotate(-9)" text-anchor="middle" dy="4">1250</text>
+<path class="ov-path" d="M1215.0 262.0c-10 20-34 18-40 36s-28 12-34 30-20 22-21 52"/>
+<path class="ov-gr-case" d="M1468 470.6l0 2.3 0.1 4.7 3.3 12.4 6.6 20 0.9 20-4.7 20-1.3 12.2 2.1 4.3 4.9 5 7.8 5.7 6.6 5.8 5.6 6 4.1 6 2.5 6 1.4 6 0.5 6-1.3 7-2.9 8-1.5 8-0.1 8 1.5 7 3 6 1.4 4-0.1 2-1.3 3-2.6 4 0.1 6 2.8 8 3.1 5.6 3.7 3.3 1.8 2.6 0 1.8-2 1.5-4 1.1-6-0.3-8-1.7-7 0.5-6 2.6-11-1.4-16-5.4-14-2.7-12 0.2-11 3.7-10 7.3-17 10.7-24 14.1-14.3 9.4-4.6 4.7-4 3.2-3.4 1.6-4.7 1.1-6 0.7-8 3.8-10 7.1-11 2.1-12-2.7-11.6-5.6-11.2-8.6-11-16.3-10.6-24-10.5-18-10.4-12-7.5-10-4.6-8-5.8-8.5-7.2-8.9-5.6-9.7-4-10.5-7-8.2-10-5.8-8.5-2.3-7 1.3-7 2.1-7 3.1-5 4-3 4.9-8 9-13 13-9.5 12.2-6 11.7-9.7 8.5-13.3 5.4-8.1 6.7-2.9 8-4.3 8.8-5.8 9.6-5.1 7-4.3 4.4-3 5.9-1.7 7.5-3.8 5.4-6 3.4-14 0.3-22-2.8-15-4.2-8-5.8-9-4.2-10-2.5-7-3.9-4-5.2-3.9-3.9-3.7-2.5-4-8.3-4.4-14-4.1-10-3.7-6-3-6.6-2.1-7.1-6.1-6.5-10-5.9-8-5.8-6-5.8-13 1.8-20 9.2-20 3.5-20-2.1-17 2-14 6.2-9 5.3-4 4.3-8 5.3-12 6.3-13 3.2-14 0-14 1.9-14 3.9-18 0.4-22-3.1-13-1-4 1.1-5 2.4-6 3.8-9 10.2-12 16.5-9.4 11.6-6.8 6.7-5.8 11.3-4.9 16-4.6 11.3-4.3 6.7-4.2 4.6-4 2.4-9 1.4-14 0.3-8.3-1.6-2.5-3.4-2.1-4.7-1.6-6-3.3-6-5.2-6-2.8-7-0.6-8-2.4-9-4.1-10-2.3-7-0.3-4-1-3.2-1.7-2.3-6.8-4.9-12-7.3-8-4.1-4-0.8-7 0.2-10 1.3-10 3-10 4.7-7 4.9-4 5.1-6.6 6.2-9.1 7.5-16 10-22.9 12.7-23.4 7.2-24 1.8-20.4-1.3-16.9-4.5-10.5-5.2-4.3-6-11.7-11-19.1-16-13.5-12.9-7.7-9.9-12.9-11.5-18-13.2-19-10.9-20-8.8-13-4.3-6 0.2-7-1.6-8-3.6-6.7-4.2-5.4-4.9-4.3-5.4-3.2-6-5.3-5.1-7.4-4.3-11.7-2.4-16-0.6-15-2.9-14-5.2-10-4.5-6-3.7-3-1.9"/>
+<path class="ov-gr" d="M1468 470.6l0 2.3 0.1 4.7 3.3 12.4 6.6 20 0.9 20-4.7 20-1.3 12.2 2.1 4.3 4.9 5 7.8 5.7 6.6 5.8 5.6 6 4.1 6 2.5 6 1.4 6 0.5 6-1.3 7-2.9 8-1.5 8-0.1 8 1.5 7 3 6 1.4 4-0.1 2-1.3 3-2.6 4 0.1 6 2.8 8 3.1 5.6 3.7 3.3 1.8 2.6 0 1.8-2 1.5-4 1.1-6-0.3-8-1.7-7 0.5-6 2.6-11-1.4-16-5.4-14-2.7-12 0.2-11 3.7-10 7.3-17 10.7-24 14.1-14.3 9.4-4.6 4.7-4 3.2-3.4 1.6-4.7 1.1-6 0.7-8 3.8-10 7.1-11 2.1-12-2.7-11.6-5.6-11.2-8.6-11-16.3-10.6-24-10.5-18-10.4-12-7.5-10-4.6-8-5.8-8.5-7.2-8.9-5.6-9.7-4-10.5-7-8.2-10-5.8-8.5-2.3-7 1.3-7 2.1-7 3.1-5 4-3 4.9-8 9-13 13-9.5 12.2-6 11.7-9.7 8.5-13.3 5.4-8.1 6.7-2.9 8-4.3 8.8-5.8 9.6-5.1 7-4.3 4.4-3 5.9-1.7 7.5-3.8 5.4-6 3.4-14 0.3-22-2.8-15-4.2-8-5.8-9-4.2-10-2.5-7-3.9-4-5.2-3.9-3.9-3.7-2.5-4-8.3-4.4-14-4.1-10-3.7-6-3-6.6-2.1-7.1-6.1-6.5-10-5.9-8-5.8-6-5.8-13 1.8-20 9.2-20 3.5-20-2.1-17 2-14 6.2-9 5.3-4 4.3-8 5.3-12 6.3-13 3.2-14 0-14 1.9-14 3.9-18 0.4-22-3.1-13-1-4 1.1-5 2.4-6 3.8-9 10.2-12 16.5-9.4 11.6-6.8 6.7-5.8 11.3-4.9 16-4.6 11.3-4.3 6.7-4.2 4.6-4 2.4-9 1.4-14 0.3-8.3-1.6-2.5-3.4-2.1-4.7-1.6-6-3.3-6-5.2-6-2.8-7-0.6-8-2.4-9-4.1-10-2.3-7-0.3-4-1-3.2-1.7-2.3-6.8-4.9-12-7.3-8-4.1-4-0.8-7 0.2-10 1.3-10 3-10 4.7-7 4.9-4 5.1-6.6 6.2-9.1 7.5-16 10-22.9 12.7-23.4 7.2-24 1.8-20.4-1.3-16.9-4.5-10.5-5.2-4.3-6-11.7-11-19.1-16-13.5-12.9-7.7-9.9-12.9-11.5-18-13.2-19-10.9-20-8.8-13-4.3-6 0.2-7-1.6-8-3.6-6.7-4.2-5.4-4.9-4.3-5.4-3.2-6-5.3-5.1-7.4-4.3-11.7-2.4-16-0.6-15-2.9-14-5.2-10-4.5-6-3.7-3-1.9"/>
+<path class="ov-peak" d="M1120.0 371.0l9 14.4h-18z"/><text class="ov-name ov-name--big" x="1134.0" y="376.0" text-anchor="start">Pic du Canigou</text><text class="ov-alt" x="1134.0" y="398.0" text-anchor="start">2784</text>
+<path class="ov-peak" d="M1088.0 406.0l6 9.6h-12z"/><text class="ov-name" x="1078.0" y="422.0" text-anchor="end">Pic Joffre</text>
+<path class="ov-peak" d="M1260.0 486.0l6 9.6h-12z"/><text class="ov-name" x="1270.0" y="504.0" text-anchor="start">Pic Barbet</text>
+<path class="ov-peak" d="M332.0 546.0l6 9.6h-12z"/><text class="ov-name" x="342.0" y="546.0" text-anchor="start">Pla Guillem</text>
+<path class="ov-refuge" d="M1209.0 267.0v-6l6-6 6 6v6z"/><text class="ov-place" x="1225.0" y="266.0" text-anchor="start">Refuge des Cortalets</text><text class="ov-alt" x="1225.0" y="281.0" text-anchor="start">2150</text>
+<path class="ov-refuge" d="M644.0 305.0v-6l6-6 6 6v6z"/><text class="ov-place" x="660.0" y="304.0" text-anchor="start">Refuge de Mariailles</text><text class="ov-alt" x="660.0" y="319.0" text-anchor="start">1718</text>
+<path class="ov-refuge" d="M1514.0 705.0v-6l6-6 6 6v6z"/><text class="ov-place" x="1508.0" y="704.0" text-anchor="end">Batère</text>
+<text class="ov-gr-label" x="1480" y="660">GR 10</text>
+<text class="ov-region" x="560" y="250">M A S S I F &#160; D U &#160; C A N I G Ó</text>
+<g class="ov-north" transform="translate(1540 70)"><path d="M0-26l9 30-9-7-9 7z"/><text y="22" text-anchor="middle">N</text></g>
+<g class="ov-scale" transform="translate(1360 960)"><path d="M0 0h100M0-5v10M50-3v6M100-5v10"/><text x="0" y="-10">0</text><text x="100" y="-10" text-anchor="middle">1 km</text></g>
+<g class="ov-coords">
+<text x="8" y="18">42°33′N</text><text x="8" y="992">42°28′N</text>
+<text x="1592" y="18" text-anchor="end">2°31′E</text><text x="96" y="18">2°19′E</text>
+</g>
+</svg>
+  </div>
 
-                <!-- Header Buttons -->
-                <div class="row">
-                    <div class="header-buttons col-md-10 col-md-offset-1">
-                        <!-- Download Resume Button -->
-                        <!-- <a href="./assets/pdf/CVJulienCappiello.pdf" class="btn btn-default btn-top-resume"><i
-                                class="fa fa-download"></i><span class="btn-hide-text">Télecharger CV</span></a>
-                        -->
-                        <!-- Mail Button -->
-                        <!-- <a href="./assets/pdf/Roadmap.pdf" class="btn btn-default btn-top-message"><i
-                                class="fa fa-road"></i><span class="btn-hide-text">Mon Roadmap</span></a> -->
-                        <!-- /Mail Button -->
-                    </div>
-                </div>
-                <!-- /Header Buttons -->
+  <div class="cartouche">
+    <div class="cartouche__strip">
+      <span>Pyrénées-Orientales · Massif du Canigó</span>
+      <span>Éd. 2026</span>
+    </div>
+    <div class="cartouche__id">
+      <img class="cartouche__photo" src="assets/img/julien-cappiello.webp" alt="Portrait de Julien Cappiello" width="396" height="480">
+      <div>
+        <h1>Julien Cappiello</h1>
+        <p class="cartouche__role">Ingénieur backend &amp; IA · lead technique</p>
+      </div>
+    </div>
+    <p class="cartouche__lede">Plus de 20 ans de code entre Paris, Mexico et Montpellier. Aujourd'hui en télétravail complet depuis Perpignan, au pied du Canigó.</p>
+    <div class="cartouche__actions">
+      <a class="btn btn--gr" href="mailto:julien@cappiello.fr">julien@cappiello.fr</a>
+      <a class="btn" href="https://github.com/xoco70" rel="me">GitHub</a>
+      <a class="btn" href="https://www.linkedin.com/in/julien-cappiello-9ba6661" rel="me">LinkedIn</a>
+    </div>
+    <dl class="legend">
+      <div><dt><span class="leg leg--gr"></span></dt><dd>Parcours pro</dd></div>
+      <div><dt><span class="leg leg--pr"></span></dt><dd>Projets perso</dd></div>
+      <div><dt><span class="leg leg--here"></span></dt><dd>Vous êtes ici : Perpignan</dd></div>
+    </dl>
+  </div>
+</section>
 
-                <!-- =============== PROFILE INTRO ====================-->
-                <div class="profile-intro row">
-                    <!-- Left Collum with Avatar pic -->
-                    <div class="col-md-4 profile-col">
-                        <!-- Avatar pic -->
-                        <div class="profile-pic">
-                            <div class="profile-border">
-                                <!-- Put your picture here ( 308px by 308px for retina display)-->
-                                <img src="./assets/images/Julien-Capiello.jpeg" alt="">
-                                <!-- /Put your picture here -->
-                            </div>
-                        </div>
-                        <!-- /Avatar pic -->
-                    </div>
-                    <!-- /Left columm with avatar pic -->
+<main>
 
-                    <!-- Right Columm -->
-                    <div class="col-md-7">
-                        <!-- Welcome Title-->
-                        <h1 class="intro-title1"><span class="color1 bold">Julien Cappiello</span></h1>
-                        <!-- /Welcome Title -->
-                        <!-- Job - -->
-                        <h2 class="intro-title2">Backend / DevOps</h2>
-                        <!-- /job -->
-                        <!-- Description -->
-                        <p>
-                            Je cherche à évoluer sur de nouveaux langages, notamment Python ou Typescript.
-                        </p>
-                        <!-- <p> Où en suis-je dans mon parcours? Regardez mon <a href="./assets/pdf/Roadmap.pdf">Roadmap</a> -->
-                        </p>
-                    </div>
-                    <!-- /Right Column -->
-                </div>
-                <!-- ============  /PROFILE INTRO ================= -->
+<section class="sec" id="profil" aria-labelledby="h-profil">
+  <h2 class="post" id="h-profil"><span class="gr" aria-hidden="true"></span><span class="post__name">Profil</span><span class="post__aside">Perpignan · 100 % à distance</span></h2>
 
-                <!-- ============  TIMELINE ================= -->
-                <div class="timeline-wrap">
-                    <div class="timeline-bg">
-                        <section class="timeline front-page-main">
+  <div class="profil">
+    <div class="profil__text">
+      <p class="big">Je conçois et je fais tourner des backends, et depuis deux ans les briques d'IA générative qui vont dedans.</p>
+      <p>Chez <strong>Doctreen</strong>, je développe une plateforme SaaS qui génère des comptes-rendus médicaux pour les radiologues. J'y ai intégré l'IA dans le produit comme dans notre façon de développer, et j'accompagne l'équipe IA/R&amp;D sur le fine-tuning d'un LLM médical (SFT, LoRA, GRPO).</p>
+      <p>Avant ça, j'ai dirigé l'informatique de <strong>Comwatt</strong> (deux équipes, vingt personnes), mené l'équipe technique de <strong>Sunchain</strong> à Perpignan, construit des forges logicielles chez <strong>Thales</strong>, et passé quinze ans au Mexique entre banques, start-ups, agences et enseignement.</p>
+      <p>Je travaille en télétravail complet depuis Perpignan, avec deux jours par mois sur site. C'est ce que je cherche pour la suite&nbsp;: un poste backend, IA ou de lead technique, <strong>100&nbsp;% à distance</strong>, déplacements ponctuels bienvenus.</p>
+    </div>
 
-                    </section>
-                    <section class="timeline informations-generales" id="informations-generales">
-                        <div class="line row timeline-margin">
-                            <div class="content-wrap">
-                                <div class="col-md-1 bg1 timeline-space full-height hidden-sm hidden-xs"
-                                     style="height: 80px;"></div>
-                                <div class="col-md-2 timeline-progress hidden-sm hidden-xs full-height"
-                                     style="height: 80px;"></div>
-                                <div class="col-md-9 bg1 full-height" style="height: 80px;"></div>
-                            </div>
-                        </div>
-                        <div class="line row">
-                            <div class="col-md-1 bg1 timeline-space full-height hidden-sm hidden-xs"
-                                 style="height: 70px;"></div>
-                            <div class="col-md-2 timeline-progress hidden-sm hidden-xs timeline-title full-height"
-                                 style="height: 70px;">
-                            </div>
-                            <div class="col-md-8 content-wrap bg1">
-                                <h2 class="section-title"> Informations Générales </h2>
-                            </div>
-                            <div class="col-md-1 bg1 timeline-space full-height hidden-sm hidden-xs"
-                                 style="height: 70px;"></div>
-                        </div>
-                        <div class="line row">
-                            <div class="col-md-1 bg1 timeline-space full-height hidden-sm hidden-xs"
-                                 style="height: 150px;"></div>
-                            <div class="col-md-2 timeline-progress hidden-sm hidden-xs full-height timeline-point "
-                                 style="height: 150px;"></div>
-                            <div class="col-md-8 content-wrap bg1">
-                                <div class="line-content">
-                                    <h3 class="section-item-title-1"></h3>
-                                    <p></p>
-                                    <div style="font-size: 14px;"><strong>Adresse</strong> : 26 rue jean baptiste Lulli – 66000
-                                        Perpignan
-                                    </div>
-                                    <div style="font-size: 14px;"><strong>Email</strong> : julien (at) cappiello (dot)
-                                        fr
-                                    </div>
-                                    <div style="font-size: 14px;"><strong>Tél</strong>&nbsp;: 06 26 40 43 32</div>
-                                    <div style="font-size: 14px;"><strong>État Civil</strong> : Célibataire</div>
-                                    <div style="font-size: 14px;"><strong>Nationalité:</strong>&nbsp;Française</div>
-                                    <p></p>
-                                </div>
-                            </div>
-                            <div class="col-md-1 bg1 timeline-space full-height hidden-sm hidden-xs"
-                                 style="height: 150px;"></div>
-                        </div>
+    <aside class="fiche" aria-label="Fiche de l'itinéraire">
+      <p class="fiche__title">Fiche de l'itinéraire</p>
+      <dl>
+        <div><dt>Départ</dt><dd>Paris, ESIEA, 2004</dd></div>
+        <div><dt>Étapes</dt><dd>Mexico · Paris · Montpellier · Perpignan</dd></div>
+        <div><dt>Durée</dt><dd>22 ans de développement, dont 8 à encadrer des équipes</dd></div>
+        <div><dt>Balisage</dt><dd>Backend · IA générative · DevOps · management</dd></div>
+        <div><dt>Point haut</dt><dd>Directeur informatique, 20 personnes</dd></div>
+        <div><dt>Accès</dt><dd>Télétravail complet depuis Perpignan (66)</dd></div>
+        <div><dt>Langues</dt><dd>Français · Español · English · Català</dd></div>
+      </dl>
+    </aside>
+  </div>
+</section>
 
-                    </section>
-                    <section class="timeline work-experience" id="work-experience">
-                        <div class="line row timeline-margin">
-                            <div class="content-wrap">
-                                <div class="col-md-1 bg1 timeline-space full-height hidden-sm hidden-xs"
-                                     style="height: 80px;"></div>
-                                <div class="col-md-2 timeline-progress hidden-sm hidden-xs full-height"
-                                     style="height: 80px;"></div>
-                                <div class="col-md-9 bg1 full-height" style="height: 80px;"></div>
-                            </div>
-                        </div>
-                        <div class="line row">
-                            <div class="col-md-1 bg1 timeline-space full-height hidden-sm hidden-xs"
-                                 style="height: 70px;"></div>
-                            <div class="col-md-2 timeline-progress hidden-sm hidden-xs timeline-title full-height"
-                                 style="height: 70px;">
-                            </div>
-                            <div class="col-md-8 content-wrap bg1">
-                                <h2 class="section-title"> EXPÉRIENCE PROFESSIONNELLE </h2>
-                            </div>
-                            <div class="col-md-1 bg1 timeline-space full-height hidden-sm hidden-xs"
-                                 style="height: 70px;"></div>
-                        </div>
-                        <!--EXP: Sunchain-->
-                        <div class="line row">
-                            <div class="col-md-1 bg1 timeline-space full-height hidden-sm hidden-xs"
-                                 style="height: 477px;"></div>
-                            <div class="col-md-2 timeline-progress hidden-sm hidden-xs full-height timeline-t4b "
-                                 style="height: 477px;"></div>
-                            <div class="col-md-8 content-wrap bg1">
-                                <div class="line-content ">
-                                    <h3 class="section-item-title-1">Comwatt, FR</h3>
-                                    <h4 class="job"><i class="fa fa-flag"></i> CTO
-                                        <span class="job-date">Nov 2022 - Dec 2023</span></h4>
-                                    <div class="job-description">
-                                        <br>
-                                        <ul>
-                                            <li class="ml-15">Gestion de 2 équipes de dev (20 personnes)
-                                                <ul>
-                                                    <li class="ml-15">Equipe Pilotage Box IoT: Dev et exploitation d’un parc de 10 000 boxes pilotant les équipements électriques énérgivores en temps réel. Dev fullstack, IoT, Data pipe- line, Machine Learning, dev firmware.
-                                                    <br/>&nbsp;&nbsp;<strong>Stack</strong> : Java, React, Kafka, k8s, GCP, Azure, Terraform, React Native, Scala, Python<br/></li>
-                                                    <li class="ml-15">Equipe Outils Commerciaux: Dev des outils permet- tant la télévente d’installations solaires
-                                                    <br/>&nbsp;&nbsp;<strong>Stack</strong>: PHP / Symfony / Angular</li>
-                                                </ul>
-                                            </li>
-                                        </ul>
-                                        <br>
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="col-md-1 bg1 timeline-space full-height hidden-sm hidden-xs"
-                                 style="height: 477px;"></div>
-                        </div>
-                        <!--EXP: Sunchain-->
-                        <div class="line row">
-                            <div class="col-md-1 bg1 timeline-space full-height hidden-sm hidden-xs"
-                                 style="height: 477px;"></div>
-                            <div class="col-md-2 timeline-progress hidden-sm hidden-xs full-height timeline-t4b "
-                                 style="height: 477px;"></div>
-                            <div class="col-md-8 content-wrap bg1">
-                                <div class="line-content ">
-                                    <h3 class="section-item-title-1">Sunchain, FR</h3>
-                                    <h4 class="job"><i class="fa fa-flag"></i> Développeur Fullstack
-                                        <span class="job-date">Jan 2019 - Nov 2022</span></h4>
-                                    <div class="job-description">
-                                        <br>
-                                        <ul>
-                                            <li class="ml-15">Acquisition de données à partir des compteurs Linky ( Enedis ) / IoT ou de l'API de l'Enedis</li>
-                                            <li class="ml-15">Insertion dans Blockchain et traitements via Smart Contracts</li>
-                                            <li class="ml-15">Visualization in a Laravel Nova app</li>
-                                            <li class="ml-15">CI / CD with Gitlab CI</li>
-                                            <li class="ml-15">Orchestraté avec Kubernetes, hébergé chez AWS</li>
-                                        </ul>
-                                            <ul>
-                                                <!-- <li class="ml-15">Mise en place d'une solution de mobilité électrique</li> -->
-                                                <li class="ml-15">Mise en place d'une solution d'ACC (Autoconsommation Collective)</li>
-                                                <li class="ml-15">IoT, Blockchain, Go, Docker, K8s, InfluxDB, AWS, React / NodeJS</li>
-                                            </ul>
-                                        <br>
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="col-md-1 bg1 timeline-space full-height hidden-sm hidden-xs"
-                                 style="height: 477px;"></div>
-                        </div>
-                        <!--EXP: Thales Services-->
-                        <div class="line row">
-                            <div class="col-md-1 bg1 timeline-space full-height hidden-sm hidden-xs"
-                                 style="height: 477px;"></div>
-                            <div class="col-md-2 timeline-progress hidden-sm hidden-xs full-height timeline-t4b "
-                                 style="height: 477px;"></div>
-                            <div class="col-md-8 content-wrap bg1">
-                                <div class="line-content ">
-                                    <h3 class="section-item-title-1">Thales Services, FR</h3>
-                                    <h4 class="job"><i class="fa fa-flag"></i> Ingénieur DevOps - Membre de l'équipe Athena Core
-                                        <span class="job-date">Oct 2017 - Sept 2018</span></h4>
-                                    <div class="job-description">
-                                        <br>
-                                            <ul>
-                                                <li class="ml-15">Mise en Intégration Continue de la Plateforme
-                                                    d’Intégration Continue ( Docker, Ansible, Jenkins )</li>
-                                                <li class="ml-15">Mise en place d'un cluster Elasticsearch / ELK (
-                                                    Docker, Docker Swarm, Ansible ) </li>
-                                            </ul>
-                                        <br>
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="col-md-1 bg1 timeline-space full-height hidden-sm hidden-xs"
-                                 style="height: 477px;"></div>
-                        </div>
-                        <!--EXP: SPMKT / T4B-->
-                        <div class="line row">
-                            <div class="col-md-1 bg1 timeline-space full-height hidden-sm hidden-xs"
-                                 style="height: 477px;"></div>
-                            <div class="col-md-2 timeline-progress hidden-sm hidden-xs full-height timeline-t4b "
-                                 style="height: 477px;"></div>
-                            <div class="col-md-8 content-wrap bg1">
-                                <div class="line-content ">
-                                    <h3 class="section-item-title-1">SP Marketing / T4B, Mex</h3>
-                                    <h4 class="job"><i class="fa fa-flag"></i> Leader de Dev / Architecte / DevOps -
-                                        <span class="job-date">2014 - 2017</span></h4>
-                                    <div class="job-description">
-                                        <br>
-                                            <strong><a href="https://controlplus.mx">Control+</a></strong> : Plateforme en ligne de RH. Dans le cadre de ce projet, j’ai
-                                            travaillé sur:<br>
-                                        <ul >
-                                            <li class="ml-15">la définition des technologies du projet ( PHP / Laravel / VueJS /  MariaDB ) </li>
-                                            <li class="ml-15">le recrutement de l’équipe technique ( le projet comptait une dizaine de personne ) </li>
-                                            <li class="ml-15">la définition du VCS Git, la plateforme en ligne, Github et le workflow relatif à ces technologies </li>
-                                            <li class="ml-15">la définition du Guideline fonctionnel et visuel </li>
-                                            <li class="ml-15">la gestion du cloud Amazon Web Services</li>
-                                            <li class="ml-15">le pipeline de CI / CD </li>
-                                            <li class="ml-15">une gestion scalable de notre application avec Elastic Beanstalk </li>
-                                            <li class="ml-15">une plateforme de Build avec Jenkins, une plateforme de qualité avec Sonar, une plateforme de bug tracking avec Sentry </li>
-                                            <li class="ml-15">un suivi technique et périodique de bonnes pratiques à mettre en oeuvre dans le projet </li>
-                                        </ul>
+<section class="sec" id="itineraire" aria-labelledby="h-iti">
+  <h2 class="post" id="h-iti"><span class="gr" aria-hidden="true"></span><span class="post__name">Itinéraire</span><span class="post__aside">2004 → 2026</span></h2>
 
-                                        <strong>SP Mobile: </strong>Dev et supervision de  l'app Android native servant à gérer les forces de ventes, CheckIn, Checkout, et data en temps réel:<br>
-                                        <ul>
-                                            <li class="ml-15">Architecture et conception de l’application Android ( Java 8 ) : GMaps API, GPS, Sqlite, Network Independence </li>
-                                            <li class="ml-15">Maintenance de l’application Web et des API REST( PHP / Yii ) </li>
-                                            <li class="ml-15">Dans une deuxième phase, Supervision et Product Owner </li>
-                                        </ul>
-                                        <br/>
-                                        <strong>Sites WordPress</strong>: Supervision fonctionelle et technique de l’équipe de développement
-                                        <br/><br/>
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="col-md-1 bg1 timeline-space full-height hidden-sm hidden-xs"
-                                 style="height: 477px;"></div>
-                        </div>
-                        <!--EXP: Universidad del Pedregal-->
-                        <div class="line row">
-                            <div class="col-md-1 bg1 timeline-space full-height hidden-sm hidden-xs"
-                                 style="height: 211px;"></div>
-                            <div class="col-md-2 timeline-progress hidden-sm hidden-xs full-height timeline-udelp "
-                                 style="height: 211px;"></div>
-                            <div class="col-md-8 content-wrap bg1">
-                                <div class="line-content line-content-education">
-                                    <h3 class="section-item-title-1">Université du Pédrégal, Mex.</h3>
-                                    <h4 class="job"><i class="fa fa-flag"></i> Professeur - <span class="job-date">2012 - 2014</span></h4>
-                                    <div class="job-description">
-                                        <br>
-                                        <ul >
-                                        <li class="ml-15"><strong>Introduction à l’algorithmique en langage C</strong></li>
-                                        <li class="ml-15"><strong>Introduction à la programmation Android</strong>:
-                                                Architecture, UI, Intents, Shared Preferences, SQLite, Broadcast Receiver ,
-                                                introduction au multithreading, connectivité, geolocation, téléphonie,
-                                                AppWidget, Fragments, ViewPager, PhoneGap, Appcelerator, HTML5, etc.<br>
-                                            </li>
-                                        </ul>
-                                        <br>
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="col-md-1 bg1 timeline-space full-height hidden-sm hidden-xs"
-                                 style="height: 211px;"></div>
-                        </div>
-                        <!--EXP: Café Amate-->
-                        <div class="line row">
-                            <div class="col-md-1 bg1 timeline-space full-height hidden-sm hidden-xs"
-                                 style="height: 173px;"></div>
-                            <div class="col-md-2 timeline-progress hidden-sm hidden-xs full-height timeline-coffee "
-                                 style="height: 173px;"></div>
-                            <div class="col-md-8 content-wrap bg1">
-                                <div class="line-content line-content-education">
-                                    <h3 class="section-item-title-1">Café Amate</h3>
-                                    <h4 class="job"><i class="fa fa-flag"></i> CEO - <span class="job-date">Déc 2011 - Sept 2013</span>
-                                    </h4>
-                                    <div class="job-description">
-                                        <p><br>
-                                            Microenterprise créée avec l’intention de générer des ressources permettant
-                                            de financer des projets écologiques et sociaux.<br>
-                                            2 employés<br>
-                                        </p>
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="col-md-1 bg1 timeline-space full-height hidden-sm hidden-xs"
-                                 style="height: 173px;"></div>
-                        </div>
-                        <!--EXP: BBVA Bancomer-->
-                        <div class="line row">
-                            <div class="col-md-1 bg1 timeline-space full-height hidden-sm hidden-xs"
-                                 style="height: 164px;"></div>
-                            <div class="col-md-2 timeline-progress hidden-sm hidden-xs full-height timeline-bank "
-                                 style="height: 164px;"></div>
-                            <div class="col-md-8 content-wrap bg1">
-                                <div class="line-content line-content-education">
-                                    <h3 class="section-item-title-1">BBVA Bancomer (Teknei), Mex</h3>
-                                    <h4 class="job"><i class="fa fa-flag"></i> Leader de Projet - <span
-                                            class="job-date">2011</span></h4>
-                                    <div class="job-description">
-                                        <p><br>
-                                            Gestion d’une équipe de 4 personnes : Maintenance du réseau Bancomer d’ATM.
-                                            Flux visuels et logiques. Technologies utilisées: JAM software et JAVA</p>
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="col-md-1 bg1 timeline-space full-height hidden-sm hidden-xs"
-                                 style="height: 164px;"></div>
-                        </div>
-                        <!--EXP: Sodexo Pass-->
-                        <div class="line row">
-                            <div class="col-md-1 bg1 timeline-space full-height hidden-sm hidden-xs"
-                                 style="height: 164px;"></div>
-                            <div class="col-md-2 timeline-progress hidden-sm hidden-xs full-height timeline-card "
-                                 style="height: 164px;"></div>
-                            <div class="col-md-8 content-wrap bg1">
-                                <div class="line-content line-content-education">
-                                    <h3 class="section-item-title-1">Sodexo Pass (Zappa), Mex</h3>
-                                    <h4 class="job"><i class="fa fa-flag"></i> Java, JEE, Struts, Développement de SEV
-                                        (Système Electronique de Tickets restaurants) - <span class="job-date">Jan 2008- Sept 2009</span>
-                                    </h4>
-                                    <div class="job-description">
-                                        <p> Développement et maintenance d’applications JEE<br>
-                                            Oracle, OAS, Oracle Forms, Oracle Reports<br>
-                                        </p>
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="col-md-1 bg1 timeline-space full-height hidden-sm hidden-xs"
-                                 style="height: 164px;"></div>
-                        </div>
-                        <!--EXP: Air France-->
-                        <div class="line row">
-                            <div class="col-md-1 bg1 timeline-space full-height hidden-sm hidden-xs"
-                                 style="height: 164px;"></div>
-                            <div class="col-md-2 timeline-progress hidden-sm hidden-xs full-height timeline-plane "
-                                 style="height: 164px;"></div>
-                            <div class="col-md-8 content-wrap bg1">
-                                <div class="line-content line-content-education">
-                                    <h3 class="section-item-title-1">Air France (Eurogiciel), Fr</h3>
-                                    <h4 class="job"><i class="fa fa-flag"></i> Java , JEE - <span class="job-date">2006 - 2007</span>
-                                    </h4>
-                                    <div class="job-description">
-                                        <p> Développement et maintenance d’applications JEE<br>
-                                            Webspere, Struts, Oracle, WSAD </p>
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="col-md-1 bg1 timeline-space full-height hidden-sm hidden-xs"
-                                 style="height: 164px;"></div>
-                        </div>
-                        <!--EXP: RNT-->
-                        <div class="line row">
-                            <div class="col-md-1 bg1 timeline-space full-height hidden-sm hidden-xs"
-                                 style="height: 164px;"></div>
-                            <div class="col-md-2 timeline-progress hidden-sm hidden-xs full-height timeline-work "
-                                 style="height: 164px;"></div>
-                            <div class="col-md-8 content-wrap bg1">
-                                <div class="line-content line-content-education">
-                                    <h3 class="section-item-title-1">RNT de Mexico, Mex</h3>
-                                    <h4 class="job"><i class="fa fa-flag"></i> Java Development, J2EE, Mobile Technology
-                                        - <span class="job-date">2004 - 2005</span></h4>
-                                    <div class="job-description">
-                                        <p> Développement d’une Plateforme Mobile de téléchargement de Contenu<br>
-                                            WAP Technologies / Website Integration </p>
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="col-md-1 bg1 timeline-space full-height hidden-sm hidden-xs"
-                                 style="height: 164px;"></div>
-                        </div>
-                    </section>
-                    <section class="timeline open-source" id="open-source">
-                        <div class="line row timeline-margin">
-                            <div class="content-wrap">
-                                <div class="col-md-1 bg1 timeline-space full-height hidden-sm hidden-xs"
-                                     style="height: 80px;"></div>
-                                <div class="col-md-2 timeline-progress hidden-sm hidden-xs full-height"
-                                     style="height: 80px;"></div>
-                                <div class="col-md-9 bg1 full-height" style="height: 80px;"></div>
-                            </div>
-                        </div>
-                        <div class="line row">
-                            <div class="col-md-1 bg1 timeline-space full-height hidden-sm hidden-xs"
-                                 style="height: 70px;"></div>
-                            <div class="col-md-2 timeline-progress hidden-sm hidden-xs timeline-title full-height"
-                                 style="height: 70px;">
-                            </div>
-                            <div class="col-md-8 content-wrap bg1">
-                                <h2 class="section-title"> OPEN SOURCE </h2>
-                            </div>
-                            <div class="col-md-1 bg1 timeline-space full-height hidden-sm hidden-xs"
-                                 style="height: 70px;"></div>
-                        </div>
+  <ol class="trail">
+    <li class="trail__here">
+      <span class="pin" aria-hidden="true"></span>
+      <p><strong>Vous êtes ici</strong> Perpignan, 2026. En poste, en télétravail complet.</p>
+    </li>
 
-                            <div class="line row">
-                                <div class="col-md-1 bg1 timeline-space full-height hidden-sm hidden-xs"
-                                    style="height: 164px;"></div>
-                                <div class="col-md-2 timeline-progress hidden-sm hidden-xs full-height timeline-github "
-                                    style="height: 164px;"></div>
-                                <div class="col-md-8 content-wrap bg1">
-                                    <div class="line-content line-content-education">
-                                        <h3 class="section-item-title-1">kendozone.com</h3>
-                                        <h4 class="job"><i class="fa fa-flag"></i> Créateur - <span
-                                                class="job-date">Décembre 2015 - Actuellement</span>
-                                        </h4>
-                                        <div class="job-description">
-                                            <p></p>
-                                            <p>Projet codé en PHP 7 / Laravel 5.5 / VueJS / MariaDB, permettant la
-                                                création
-                                                de tournoi de Kendo, l’invitation et la gestion des compétiteurs, et la
-                                                génération d’arbres de competition paramétrisable. <a
-                                                    href="https://kendozone.com/">Kendozone</a><br>
-                                                Le noyau du système est disponible sur Github en licence MIT : <a
-                                                    href="https://github.com/xoco70/laravel-tournaments">Laravel
-                                                    Tournaments</a></p>
-                                        </div>
-                                    </div>
-                                </div>
-                                <div class="col-md-1 bg1 timeline-space full-height hidden-sm hidden-xs"
-                                    style="height: 164px;"></div>
-                            </div>
-                            <div class="line row">
-                                <div class="col-md-1 bg1 timeline-space full-height hidden-sm hidden-xs"
-                                    style="height: 164px;"></div>
-                                <div class="col-md-2 timeline-progress hidden-sm hidden-xs full-height timeline-github "
-                                    style="height: 164px;"></div>
-                                <div class="col-md-8 content-wrap bg1">
-                                    <div class="line-content line-content-education">
-                                        <h3 class="section-item-title-1">LARAVEL TOURNAMENTS</h3>
-                                        <h4 class="job"><i class="fa fa-flag"></i> Créateur - <span
-                                                class="job-date">2017</span>
-                                        </h4>
-                                        <div class="job-description">
-                                            <p></p>
-                                            <p>Plugin Laravel qui externalise la création de tournoi personalisable.
-                                                Le plugin est disponible sur Github en licence MIT :
-                                                <a href="https://github.com/xoco70/laravel-tournaments">Laravel
-                                                    Tournaments</a>
-                                            </p>
-                                        </div>
-                                    </div>
-                                </div>
-                                <div class="col-md-1 bg1 timeline-space full-height hidden-sm hidden-xs"
-                                    style="height: 164px;"></div>
-                            </div>
-                        </section>
-                        <section class="timeline conocimientos" id="conocimientos">
-                            <div class="line row timeline-margin">
-                                <div class="content-wrap">
-                                    <div class="col-md-1 bg1 timeline-space full-height hidden-sm hidden-xs"
-                                        style="height: 80px;"></div>
-                                    <div class="col-md-2 timeline-progress hidden-sm hidden-xs full-height"
-                                        style="height: 80px;"></div>
-                                    <div class="col-md-9 bg1 full-height" style="height: 80px;"></div>
-                                </div>
-                            </div>
-                            <div class="line row">
-                                <div class="col-md-1 bg1 timeline-space full-height hidden-sm hidden-xs"
-                                    style="height: 70px;"></div>
-                                <div class="col-md-2 timeline-progress hidden-sm hidden-xs timeline-title full-height"
-                                    style="height: 70px;">
-                                </div>
-                                <div class="col-md-8 content-wrap bg1">
-                                    <h2 class="section-title">Skills</h2>
-                                </div>
-                                <div class="col-md-1 bg1 timeline-space full-height hidden-sm hidden-xs"
-                                    style="height: 70px;"></div>
-                            </div>
-                            <div class="line row">
-                                <div class="col-md-1 bg1 timeline-space full-height hidden-sm hidden-xs"
-                                    style="height: 399px;"></div>
-                                <div class="col-md-2 timeline-progress hidden-sm hidden-xs full-height timeline-point "
-                                    style="height: 399px;"></div>
-                                <div class="col-md-8 content-wrap bg1">
-                                    <div class="line-content">
-                                        <div class="vc_row wpb_row vc_row-fluid">
-                                            <p></p>
-                                            <div class="wpb_column vc_column_container vc_col-sm-4">
-                                                <div class="vc_column-inner ">
-                                                    <div class="wpb_wrapper">
-                                                        <div class="wpb_text_column wpb_content_element ">
-                                                            <div class="wpb_wrapper">
-                                                                <h3 class="section-item-title-1">Back End</h3>
-                                                                <p>PHP, Laravel / Lumen, symfony</p>
-                                                                <p>Java JEE, Android</p>
-                                                                <p>Langage Go, microservices</p>
-                                                                <p>PHPUnit, Codeception, XDebug, Composer</p>
-                                                                <p>RESTful APIs, MVC, Authentication, JWT</p>
-                                                                <p>SOLID, YAGNI, KISS, DRY</p>
-                                                                <p>Design Patterns, Unit / Functional / Acceptance
-                                                                    Testing</p>
-                                                                <p>PgSQL, MariaDB, Oracle</p>
-                                                                <p>Elasticsearch / Logstash / Kibana, Grafana</p>
+    <li class="step">
+      <div class="step__when"><span class="step__n">Étape 01</span><time>mars 2025</time><span>→ aujourd'hui</span></div>
+      <div class="step__body">
+        <h3>Doctreen <span class="step__role">Développeur fullstack senior, IA</span></h3>
+        <p class="step__where">Montpellier · en télétravail depuis Perpignan, 2 jours par mois sur site</p>
+        <p>Plateforme SaaS qui génère des comptes-rendus médicaux assistés par IA pour les radiologues.</p>
+        <ul>
+          <li>Développement de fonctionnalités back et front, prompt tuning</li>
+          <li>Intégration de l'IA dans le produit et dans le cycle de développement, animation de workshops</li>
+          <li>Lancement de l'équipe IA, suivi et support du fine-tuning d'un LLM médical</li>
+          <li>Résorption de la dette technique backend, veille IA</li>
+        </ul>
+        <p class="stack">TypeScript · NestJS · React · Python / FastAPI · MongoDB · Docker · Keycloak · GitLab · Claude Code · Cursor</p>
+      </div>
+    </li>
 
-                                                            </div>
-                                                        </div>
-                                                    </div>
-                                                </div>
-                                            </div>
-                                            <div class="wpb_column vc_column_container vc_col-sm-4">
-                                                <div class="vc_column-inner ">
-                                                    <div class="wpb_wrapper">
-                                                        <div class="wpb_text_column wpb_content_element ">
-                                                            <div class="wpb_wrapper">
-                                                                <h3 class="section-item-title-1">Front End</h3>
-                                                                <p>VueJs, HTML, CSS, Javascript,  JQuery</p>
-                                                                <p>Bootstrap, LESS</p>
-                                                                <p>ES6, Webpack, Gulp, NPM</p>
-                                                                <p>CMS: Jekyll, WordPress, Joomla</p>
-                                                                <p>Adobe Dw, Ph, Id</p>
-                                                                <h3 class="section-item-title-1">PM</h3>
-                                                                <p>SCRUM, ClubHouse, Pivotal Tracker, Redmine</p>
+    <li class="step step--pause">
+      <div class="step__when">2023 – 2024</div>
+      <div class="step__body">
+        <h3>Entre deux étapes</h3>
+        <p>Préparation au probatoire d'accompagnateur en moyenne montagne (UCPA, Val Cenis), Bachelor Wine Business Management (Thuir), puis lancement de Viny'aqui.</p>
+      </div>
+    </li>
 
-                                                            </div>
-                                                        </div>
-                                                    </div>
-                                                </div>
-                                            </div>
-
-                                            <div class="wpb_column vc_column_container vc_col-sm-4">
-                                                <div class="vc_column-inner ">
-                                                    <div class="wpb_wrapper">
-                                                        <div class="wpb_text_column wpb_content_element ">
-                                                            <div class="wpb_wrapper">
-                                                                <h3 class="section-item-title-1">DevOps</h3>
-                                                                <p>Kubernetes, Docker, Swarm, Ansible</p>
-                                                                <p>Git, SVN, Github, Gitlab</p>
-                                                                <p>Ubuntu, Centos, Terminal, SSH, Bash, Vim.</p>
-                                                                <p>CI / CD , Jenkins, Code Pipeline, Groovy</p>
-                                                                <p>Nginx, Apache.</p>
-                                                                <h3 class="section-item-title-1">Arch. Cloud</h3>
-                                                                <div align="center"><img 
-                                                                            src="./assets/images/certif.png" width="100"
-                                                                            height="100"></div>
-                                                            </div>
-                                                        </div>
-                                                    </div>
-                                                </div>
-                                            </div>
-                                        </div>
-                                        <!-- <p align="center"><a href="./assets/pdf/Roadmap.pdf">+ de
-                                                détails? Voir mon Roadmap</a></p> -->
-                                        <p></p>
-                                    </div>
-                                </div>
-                                <div class="col-md-1 bg1 timeline-space full-height hidden-sm hidden-xs"
-                                    style="height: 399px;"></div>
-                            </div>
-
-                        </section>
-                        <section class="timeline education" id="education">
-                            <div class="line row timeline-margin">
-                                <div class="content-wrap">
-                                    <div class="col-md-1 bg1 timeline-space full-height hidden-sm hidden-xs"
-                                        style="height: 80px;"></div>
-                                    <div class="col-md-2 timeline-progress hidden-sm hidden-xs full-height"
-                                        style="height: 80px;"></div>
-                                    <div class="col-md-9 bg1 full-height" style="height: 80px;"></div>
-                                </div>
-                            </div>
-                            <div class="line row">
-                                <div class="col-md-1 bg1 timeline-space full-height hidden-sm hidden-xs"
-                                    style="height: 70px;"></div>
-                                <div class="col-md-2 timeline-progress hidden-sm hidden-xs timeline-title full-height"
-                                    style="height: 70px;">
-                                </div>
-                                <div class="col-md-8 content-wrap bg1">
-                                    <h2 class="section-title">Formation</h2>
-                                </div>
-                                <div class="col-md-1 bg1 timeline-space full-height hidden-sm hidden-xs"
-                                    style="height: 70px;"></div>
-                            </div>
-                            <div class="line row">
-                                <div class="col-md-1 bg1 timeline-space full-height hidden-sm hidden-xs"
-                                    style="height: 173px;"></div>
-                                <div class="col-md-2 timeline-progress hidden-sm hidden-xs full-height timeline-education "
-                                    style="height: 173px;"></div>
-                                <div class="col-md-8 content-wrap bg1">
-                                    <div class="line-content line-content-education">
-                                        <h3 class="section-item-title-1">Ingénieur Informaticien</h3>
-                                        <h4 class="graduation-time"><i class="fa fa-university"></i> ESIEA (1998-2004
-                                            Paris,
-                                            France) - <span class="graduation-date">Promotion 2004</span></h4>
-                                        <div class="graduation-description">
-                                            <p> Fondée en 1958 et habilitée par la CTI pour ses deux campus de Paris et
-                                                Laval, l’ESIEA forme des ingénieur(e)s généralistes des Sciences et
-                                                Technologies du Numérique, adaptables à leur environnement technique et
-                                                humain, ainsi qu’aux exigences de secteurs d’activité très diversifiés
-                                                en
-                                                France et à l’international. </p>
-                                        </div>
-                                    </div>
-                                </div>
-                                <div class="col-md-1 bg1 timeline-space full-height hidden-sm hidden-xs"
-                                    style="height: 173px;"></div>
-                            </div>
-                            <div class="line row">
-                                <div class="col-md-1 bg1 timeline-space full-height hidden-sm hidden-xs"
-                                    style="height: 164px;"></div>
-                                <div class="col-md-2 timeline-progress hidden-sm hidden-xs full-height timeline-education "
-                                    style="height: 164px;"></div>
-                                <div class="col-md-8 content-wrap bg1">
-                                    <div class="line-content line-content-education">
-                                        <h3 class="section-item-title-1">Master en Eco-Anthropologie</h3>
-                                        <h4 class="graduation-time"><i class="fa fa-university"></i> Musée National
-                                            d'Histoire Naturelle, Paris (2010) - <span class="graduation-date">Promotion
-                                                2010</span>
-                                        </h4>
-                                        <div class="graduation-description">
-                                            <p> Mémoire: <a
-                                                    href="./assets/pdf/CAPPIELLO_2010_fr_Full.pdf">“Acquisition,
-                                                    transmission et socialisation des savoirs locaux associés aux
-                                                    plantes
-                                                    médicinales à Amatlán de Quetzalcóatl, Morelos – Mexique. Le cas de
-                                                    la
-                                                    clinique de médecine traditionnelle « Atekokolli »</a><br>
-                                            </p>
-                                        </div>
-                                    </div>
-                                </div>
-                                <div class="col-md-1 bg1 timeline-space full-height hidden-sm hidden-xs"
-                                    style="height: 164px;"></div>
-                            </div>
-
-                        </section>
-                        <section class="timeline languages" id="languages">
-                            <div class="line row timeline-margin">
-                                <div class="content-wrap">
-                                    <div class="col-md-1 bg1 timeline-space full-height hidden-sm hidden-xs"
-                                        style="height: 80px;"></div>
-                                    <div class="col-md-2 timeline-progress hidden-sm hidden-xs full-height"
-                                        style="height: 80px;"></div>
-                                    <div class="col-md-9 bg1 full-height" style="height: 80px;"></div>
-                                </div>
-                            </div>
-                            <div class="line row">
-                                <div class="col-md-1 bg1 timeline-space full-height hidden-sm hidden-xs"
-                                    style="height: 70px;"></div>
-                                <div class="col-md-2 timeline-progress hidden-sm hidden-xs timeline-title full-height"
-                                    style="height: 70px;">
-                                </div>
-                                <div class="col-md-8 content-wrap bg1">
-                                    <h2 class="section-title">Langues vivantes</h2>
-                                </div>
-                                <div class="col-md-1 bg1 timeline-space full-height hidden-sm hidden-xs"
-                                    style="height: 70px;"></div>
-                            </div>
-                            <div class="line row">
-                                <div class="col-md-1 bg1 timeline-space full-height hidden-sm hidden-xs"
-                                    style="height: 82px;"></div>
-                                <div class="col-md-2 timeline-progress hidden-sm hidden-xs full-height timeline-point "
-                                    style="height: 82px;"></div>
-                                <div class="col-md-8 content-wrap bg1">
-                                    <div class="line-content">
-                                        <h3 class="section-item-title-1">Français</h3>
-                                        <p>Langue maternelle </p>
-                                    </div>
-                                </div>
-                                <div class="col-md-1 bg1 timeline-space full-height hidden-sm hidden-xs"
-                                    style="height: 82px;"></div>
-                            </div>
-                            <div class="line row">
-                                <div class="col-md-1 bg1 timeline-space full-height hidden-sm hidden-xs"
-                                    style="height: 82px;"></div>
-                                <div class="col-md-2 timeline-progress hidden-sm hidden-xs full-height timeline-point "
-                                    style="height: 82px;"></div>
-                                <div class="col-md-8 content-wrap bg1">
-                                    <div class="line-content">
-                                        <h3 class="section-item-title-1">Espagnol</h3>
-                                        <p>100% – 14 ans au Mexique</p>
-                                    </div>
-                                </div>
-                                <div class="col-md-1 bg1 timeline-space full-height hidden-sm hidden-xs"
-                                    style="height: 82px;"></div>
-                            </div>
-                            <div class="line row">
-                                <div class="col-md-1 bg1 timeline-space full-height hidden-sm hidden-xs"
-                                    style="height: 82px;"></div>
-                                <div class="col-md-2 timeline-progress hidden-sm hidden-xs full-height timeline-point "
-                                    style="height: 82px;"></div>
-                                <div class="col-md-8 content-wrap bg1">
-                                    <div class="line-content">
-                                        <h3 class="section-item-title-1">Anglais</h3>
-                                        <p>90% (825 pt – TOEIC en 2003) </p>
-                                    </div>
-                                </div>
-                                <div class="col-md-1 bg1 timeline-space full-height hidden-sm hidden-xs"
-                                    style="height: 82px;"></div>
-                            </div>
-
-                        </section>
-                        <section class="timeline interests-2" id="interests-2">
-                            <div class="line row timeline-margin">
-                                <div class="content-wrap">
-                                    <div class="col-md-1 bg1 timeline-space full-height hidden-sm hidden-xs"
-                                        style="height: 80px;"></div>
-                                    <div class="col-md-2 timeline-progress hidden-sm hidden-xs full-height"
-                                        style="height: 80px;"></div>
-                                    <div class="col-md-9 bg1 full-height" style="height: 80px;"></div>
-                                </div>
-                            </div>
-                            <div class="line row">
-                                <div class="col-md-1 bg1 timeline-space full-height hidden-sm hidden-xs"
-                                    style="height: 70px;"></div>
-                                <div class="col-md-2 timeline-progress hidden-sm hidden-xs timeline-title full-height"
-                                    style="height: 70px;">
-                                </div>
-                                <div class="col-md-8 content-wrap bg1">
-                                    <h2 class="section-title">Loisirs</h2>
-                                </div>
-                                <div class="col-md-1 bg1 timeline-space full-height hidden-sm hidden-xs"
-                                    style="height: 70px;"></div>
-                            </div>
-                            <div class="line row">
-                                <div class="col-md-1 bg1 timeline-space full-height hidden-sm hidden-xs"
-                                    style="height: 142px;"></div>
-                                <div class="col-md-2 timeline-progress hidden-sm hidden-xs full-height timeline-point "
-                                    style="height: 142px;"></div>
-                                <div class="col-md-8 content-wrap bg1">
-                                    <div class="line-content">
-                                        <h3 class="section-item-title-1">Kendo</h3>
-                                        <p>4ème Dan de Kendo, le Kendo est un art martial japonais et une passion que je
-                                            pratique depuis 2008. La pratique régulière du Kendo fait de moi une
-                                            personne plus forte dans la vie quotidienne. J’ai mélangé la passion avec mes
-                                            connaissances pour créer: <a href="https://github.com/xoco70/kendozone">Kendozone</a></p>
-                                    </div>
-                                </div>
-                                <div class="col-md-1 bg1 timeline-space full-height hidden-sm hidden-xs"
-                                    style="height: 142px;"></div>
-                            </div>
-                            <div class="line row">
-                                <div class="col-md-1 bg1 timeline-space full-height hidden-sm hidden-xs"
-                                    style="height: 102px;"></div>
-                                <div class="col-md-2 timeline-progress hidden-sm hidden-xs full-height timeline-point "
-                                    style="height: 102px;"></div>
-                                <div class="col-md-8 content-wrap bg1">
-                                    <div class="line-content">
-                                        <h3 class="section-item-title-1">Voyage</h3>
-                                        <p> J’ai Voyagé dans plus de 17 pays, dans 4 continents – J’ai vécu 14 ans au
-                                            Mexique, où j’ai voyagé dans 24 des&nbsp;31 états du pays </p>
-                                    </div>
-                                </div>
-                                <div class="col-md-1 bg1 timeline-space full-height hidden-sm hidden-xs"
-                                    style="height: 102px;"></div>
-                            </div>
-                            <div class="line row">
-                                <div class="col-md-1 bg1 timeline-space full-height hidden-sm hidden-xs"
-                                    style="height: 82px;"></div>
-                                <div class="col-md-2 timeline-progress hidden-sm hidden-xs full-height timeline-point "
-                                    style="height: 82px;"></div>
-                                <div class="col-md-8 content-wrap bg1">
-                                    <div class="line-content">
-                                        <h3 class="section-item-title-1">Randonnée</h3>
-                                        <p>Traversée des Pyrenées via GR10 / HRP en Juin-Juillet 2021<br></p>
-                                        <p> Grande traversée des Alpes via le GR5 en Juillet 2022<br></p>
-                                        <p> Je souhaite obtenir le diplôme d'état d'Accompagnateur en Moyenne Montagne et effectuer des randonnées oenologiques dans le Roussillon<br></p>
-                                    </div>
-                                </div>
-                                <div class="col-md-1 bg1 timeline-space full-height hidden-sm hidden-xs"
-                                    style="height: 82px;"></div>
-                            </div>
-                            <div class="line row">
-                                <div class="col-md-1 bg1 timeline-space full-height hidden-sm hidden-xs"
-                                    style="height: 102px;"></div>
-                                <div class="col-md-2 timeline-progress hidden-sm hidden-xs full-height timeline-point "
-                                    style="height: 102px;"></div>
-                                <div class="col-md-8 content-wrap bg1">
-                                    <div class="line-content">
-                                        <h3 class="section-item-title-1">Son Jarocho</h3>
-                                        <p>Musicien amateur et passionné par le “son”. Cette musique traditionnelle mexicaine fait le lien entre la nature, la culture, et la tradition<br>
-                                        </p>
-                                    </div>
-                                </div>
-                                <div class="col-md-1 bg1 timeline-space full-height hidden-sm hidden-xs"
-                                    style="height: 102px;"></div>
-                            </div>
-                            
-
-                        </section>
-                        <section class="timeline contact" id="contact">
-                            <div class="line row timeline-margin">
-                                <div class="content-wrap">
-                                    <div class="col-md-1 bg1 timeline-space full-height hidden-sm hidden-xs"
-                                        style="height: 80px;"></div>
-                                    <div class="col-md-2 timeline-progress hidden-sm hidden-xs full-height"
-                                        style="height: 80px;"></div>
-                                    <div class="col-md-9 bg1 full-height" style="height: 80px;"></div>
-                                </div>
-                            </div>
-                            <div class="line row">
-                                <div class="col-md-1 bg1 timeline-space full-height hidden-sm hidden-xs"
-                                    style="height: 70px;"></div>
-                                <div class="col-md-2 timeline-progress hidden-sm hidden-xs timeline-title full-height "
-                                    style="height: 70px;">
-                                </div>
-                                <div class="col-md-8 content-wrap bg1">
-                                    <h2 class="section-title">Contact</h2>
-                                </div>
-                                <div class="col-md-1 bg1 timeline-space full-height hidden-sm hidden-xs"
-                                    style="height: 70px;"></div>
-                            </div>
-                            <div class="line row">
-                                <div class="col-md-1 bg1 timeline-space full-height hidden-sm hidden-xs"
-                                    style="height: 516px;"></div>
-                                <div class="col-md-2 timeline-progress hidden-sm hidden-xs full-height  timeline-mail"
-                                    style="height: 516px;"></div>
-                                <div class="col-md-8 content-wrap bg1">
-                                    <div class="line-content contact-content">
-                                        <h3 class="section-item-title-1">LEAVE ME A MESSAGE</h3>
-                                        <div class="row">
-                                            <div class="col-md-8 contact-form-wrapper">
-                                                <div role="form" class="wpcf7" id="wpcf7-f6902-p7253-o1" lang="es-ES"
-                                                    dir="ltr">
-                                                    <div class="screen-reader-response"></div>
-
-                                                    <form action="https://formspree.io/julien@cappiello.fr"
-                                                        method="post">
-                                                        <input type="text" name="_gotcha" style="display:none" />
-                                                        <p>Nom<br>
-                                                            <input type="text" name="your-name" value="" size="40"
-                                                                aria-required="true" aria-invalid="false">
-                                                        </p>
-                                                        <p>E-mail<br>
-                                                            <input type="email" name="_replyto" value="" size="40"
-                                                                aria-required="true" aria-invalid="false">
-                                                        </p>
-                                                        <p>Objet<br>
-                                                            <input type="text" name="your-subject" value="" size="40"
-                                                                aria-invalid="false">
-                                                        </p>
-                                                        <p>Message<br>
-                                                            <textarea name="your-message" cols="40" rows="10"
-                                                                aria-invalid="false"></textarea>
-                                                        </p>
-                                                        <p><input type="submit" value="Send"></p>
-                                                        <div class="response-output response-display-none"></div>
-                                                    </form>
-                                                </div>
-                                            </div>
-                                            <div class="col-md-4 contact-infos">
-                                                <h4 class="contact-subtitle-1"></h4>
-                                                <p></p>
-                                                <h4 class="contact-subtitle-1">TEL</h4>
-                                                <p>+33 (6) 26 40 43 32</p>
-                                                <h4 class="contact-subtitle-1">EMAIL</h4>
-                                                <p>julien(at)cappiello(dot)fr</p>
-                                            </div>
-                                        </div>
-                                    </div>
-                                </div>
-                                <div class="col-md-1 bg1 timeline-space full-height hidden-sm hidden-xs"
-                                    style="height: 516px;"></div>
-                            </div>
-                        </section>
-                        <!-- ====>> SECTION: THANK YOU <<====-->
-                        <section class="timeline profile-infos">
-                            <div class="line row timeline-margin timeline-margin-big">
-                                <div class="content-wrap">
-                                    <div class="col-md-1 bg1 timeline-space full-height hidden-sm hidden-xs"
-                                        style="height: 260px;"></div>
-                                    <div class="col-md-2 timeline-progress hidden-sm hidden-xs full-height"
-                                        style="height: 260px;"></div>
-                                    <div class="col-md-9 bg1 full-height" style="height: 260px;"></div>
-                                </div>
-                            </div>
-                            <div class="line row line-thank-you">
-                                <div class="col-md-1 bg1 timeline-space full-height hidden-sm hidden-xs"
-                                    style="height: 78px;"></div>
-                                <div class="col-md-2 timeline-progress hidden-sm hidden-xs full-height timeline-point "
-                                    style="height: 78px;"></div>
-                                <div class="col-md-8 content-wrap bg1">
-                                    <div class="line-content">
-                                        <h3 class="thank-you">
-                                            Merci! </h3>
-                                    </div>
-                                </div>
-                                <div class="col-md-1 bg1 timeline-space full-height hidden-sm hidden-xs"
-                                    style="height: 78px;"></div>
-                            </div>
-                        </section>
-
-                    </div>
-                </div>
-
-                <!-- ============  FOOTER ================= -->
-                <footer id="footer" class="row">
-                    <!-- Put your Quote Here-->
-                    <p class="quote"></p>
-                    <!-- /Quote -->
-                    <!-- Quote Autor -->
-                    <p class="author">2021 - Julien Cappiello</p>
-                    <!-- /Quote Autor -->
-                </footer>
-                <!-- ============  /FOOTER ================= -->
-            </div>
+    <li class="step">
+      <div class="step__when"><span class="step__n">Étape 02</span><time>oct. 2021</time><span>→ janv. 2023</span></div>
+      <div class="step__body">
+        <h3>Comwatt <span class="step__role">Directeur informatique</span></h3>
+        <p class="step__where">Montpellier</p>
+        <p>Optimisation énergétique pour particuliers et entreprises. Deux équipes de développement, vingt personnes.</p>
+        <div class="split">
+          <div>
+            <h4>Équipe pilotage box IoT</h4>
+            <p>Développement et exploitation d'un parc de 10&nbsp;000 box qui pilotent en temps réel les équipements électriques énergivores : fullstack, IoT, data pipeline, machine learning, firmware.</p>
+            <p class="stack">Java · React · Kafka · Kubernetes · GCP · Azure · Terraform · React Native · Scala · Python</p>
+          </div>
+          <div>
+            <h4>Équipe outils commerciaux</h4>
+            <p>Outils de télévente d'installations solaires.</p>
+            <p class="stack">PHP / Symfony · Angular</p>
+          </div>
         </div>
+        <ul>
+          <li>Audit des équipes, médiation entre parties prenantes, communication et gestion de crise</li>
+          <li>Recrutement en marché tendu, management, évaluations individuelles, plan de formation</li>
+          <li>Workshops, mise en place de la revue de code, planification du remboursement de la dette technique</li>
+          <li>Mains dans le code : React, DevOps, reprise de la data pipeline en Scala</li>
+        </ul>
+      </div>
+    </li>
+
+    <li class="step">
+      <div class="step__when"><span class="step__n">Étape 03</span><time>janv. 2019</time><span>→ oct. 2021</span></div>
+      <div class="step__body">
+        <h3>Sunchain <span class="step__role">Team lead</span></h3>
+        <p class="step__where">Perpignan</p>
+        <p>Start-up de l'énergie décentralisée : blockchain et autoconsommation collective.</p>
+        <ul>
+          <li>Management d'une équipe pluridisciplinaire, informatique et électronique, en agile</li>
+          <li>Supervision du développement d'un ERL 5G compatible Linky, intégration IoT / blockchain et sécurité</li>
+          <li>Mise en place et exploitation d'une blockchain Hyperledger Fabric 1.4, refactoring du SI</li>
+          <li>Application web : ratio solaire / réseau pour les usagers, gestion de l'opération d'autoconsommation collective pour la PMO, outils d'administration</li>
+        </ul>
+        <p class="stack">Go · Docker · Kubernetes · AWS · microservices · Laravel · Vue.js · InfluxDB · TimescaleDB</p>
+      </div>
+    </li>
+
+    <li class="step">
+      <div class="step__when"><span class="step__n">Étape 04</span><time>oct. 2017</time><span>→ juin 2018</span></div>
+      <div class="step__body">
+        <h3>Thales Services <span class="step__role">Ingénieur DevOps</span></h3>
+        <p class="step__where">via Adentis</p>
+        <p>Athena, projet national : une forge logicielle dans le cloud, livrée en un clic aux développeurs de Thales.</p>
+        <ul>
+          <li>Intégration continue de la forge, écriture des pipelines Jenkins</li>
+          <li>Déploiement d'ELK sur Docker Swarm</li>
+        </ul>
+        <p class="stack">Docker Swarm · Ansible · Jenkins · Groovy · ELK · OpenStack · Packer</p>
+      </div>
+    </li>
+
+    <li class="step">
+      <div class="step__when"><span class="step__n">Étape 05</span><time>mai 2014</time><span>→ sept. 2017</span></div>
+      <div class="step__body">
+        <h3>SP Marketing / T4B <span class="step__role">Team lead</span></h3>
+        <p class="step__where">Mexico</p>
+        <p>Agence de solutions digitales, lancement d'un SaaS de ressources humaines, «&nbsp;Ctrl+&nbsp;».</p>
+        <ul>
+          <li>Architecture et développement backend, frontend et mobile</li>
+          <li>Déploiement sur AWS, veille et implémentations serverless</li>
+          <li>Workflow de développement, code reviews, pipeline CI/CD, rituels agiles</li>
+          <li>Application Android / Ionic de suivi des employés, recrutement de l'équipe</li>
+        </ul>
+        <p class="stack">Laravel · Vue.js · AWS · Serverless · Android · Ionic</p>
+      </div>
+    </li>
+
+    <li class="step step--early">
+      <div class="step__when"><span class="step__n">Étapes 06 – 11</span>2004 → 2014</div>
+      <div class="step__body">
+        <h3>Les premières étapes</h3>
+        <table class="early">
+          <tbody>
+            <tr><th scope="row">2012 – 2014</th><td><strong>Université du Pedregal</strong>, Mexico. Professeur d'informatique : algorithmique en C, développement Android en Java.</td></tr>
+            <tr><th scope="row">2012 – 2014</th><td><strong>Café Amate</strong>, Mexico. Freelance : applications Android sur mesure, sites WordPress. Et barista, café d'altitude.</td></tr>
+            <tr><th scope="row">2011 – 2012</th><td><strong>Bancomer</strong> via Teknei, Mexico. Tech lead : écrans du réseau de distributeurs (NCR, Diebold Nixdorf) d'une des premières banques du pays, équipe de quatre.</td></tr>
+            <tr><th scope="row">2007 – 2009</th><td><strong>Sodexo Pass</strong> via Zappa, Mexico. Développeur Java / JEE : dématérialisation des titres-restaurant, Oracle Forms &amp; Reports.</td></tr>
+            <tr><th scope="row">2006 – 2007</th><td><strong>Air France</strong> via Eurogiciel. Développeur Java / JEE sur les applications internes.</td></tr>
+            <tr><th scope="row">2004 – 2005</th><td><strong>RNT de México</strong>. Développeur Java : plateforme WAP de contenus pour mobiles.</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </li>
+
+    <li class="trail__start">
+      <span class="gr" aria-hidden="true"></span>
+      <p><strong>Départ</strong> ESIEA, Paris, 2004.</p>
+    </li>
+  </ol>
+</section>
+
+<section class="sec" id="sac" aria-labelledby="h-sac">
+  <h2 class="post" id="h-sac"><span class="gr" aria-hidden="true"></span><span class="post__name">Le sac</span><span class="post__aside">compétences</span></h2>
+
+  <div class="sac">
+    <section class="poche">
+      <h3>IA générative</h3>
+      <ul>
+        <li>LLM intégrés dans des SaaS en production</li>
+        <li>Prompt engineering avancé</li>
+        <li>Agents IA et serveurs MCP</li>
+        <li>Fine-tuning : SFT, LoRA, GRPO, évaluation de modèles, jeux de données</li>
+        <li>Optimisation de la consommation de tokens</li>
+      </ul>
     </section>
-    <!-- /CONTENT
-========================================================= -->
+    <section class="poche">
+      <h3>Backend</h3>
+      <ul>
+        <li>TypeScript / NestJS</li>
+        <li>Python / FastAPI</li>
+        <li>PHP / Laravel, Symfony</li>
+        <li>Go, Java</li>
+        <li>API REST, SOAP</li>
+        <li>Clean architecture, SOLID, programmation fonctionnelle</li>
+      </ul>
+    </section>
+    <section class="poche">
+      <h3>DevOps &amp; cloud</h3>
+      <ul>
+        <li>AWS, certifié Solutions Architect Associate</li>
+        <li>GCP, Azure</li>
+        <li>Kubernetes, Docker, Docker Swarm</li>
+        <li>Terraform, Ansible, Packer</li>
+        <li>GitHub Actions, GitLab CI, Jenkins</li>
+      </ul>
+    </section>
+    <section class="poche">
+      <h3>Données</h3>
+      <ul>
+        <li>PostgreSQL, MySQL</li>
+        <li>MongoDB</li>
+        <li>TimescaleDB, InfluxDB</li>
+        <li>Kafka</li>
+        <li>Hyperledger Fabric</li>
+      </ul>
+    </section>
+    <section class="poche">
+      <h3>Front &amp; mobile</h3>
+      <ul>
+        <li>React, Vue.js, Angular</li>
+        <li>WXT (extensions navigateur)</li>
+        <li>Android en Java, React Native, Ionic</li>
+      </ul>
+    </section>
+    <section class="poche">
+      <h3>Équipe</h3>
+      <ul>
+        <li>Management jusqu'à 20 personnes</li>
+        <li>Recrutement en marché tendu</li>
+        <li>Daily, sprint planning, review, rétrospective</li>
+        <li>Workshops, revue de code, pair programming</li>
+      </ul>
+    </section>
+  </div>
+</section>
 
-    <script>
-        jQuery(document).ready(function () {
-            if (jQuery(".vt_animate").hasClass("animated")) {
-                jQuery(".vt_animate").removeClass("animated");
-                jQuery(".vt_animate").addClass("animated");
-            }
-            else {
-                jQuery(".vt_animate").addClass("animated");
-            }
-        });
-    </script>
-    <script type="text/javascript">
-        if (navigator.appVersion.indexOf("MSIE 8.") != -1 || navigator.appVersion.indexOf("MSIE 9.") != -1) {
-            document.body.className += ' mg_old_loader';
-        } else {
-            document.body.className += ' mg_new_loader';
-        }
-        if (navigator.appVersion.indexOf("MSIE") != -1 || navigator.appVersion.indexOf("rv:11.") != -1) {
-            document.body.className += ' mg_side_ie_fix';
-        }
-    </script>
+<section class="sec" id="boucles" aria-labelledby="h-boucles">
+  <h2 class="post post--pr" id="h-boucles"><span class="pr" aria-hidden="true"></span><span class="post__name">Boucles</span><span class="post__aside">projets perso</span></h2>
 
-    <!-- <div id="lang_sel_footer">
-    <ul>
-        <li><a href="https://julien.cappiello.fr/" class="lang_sel_sel"><img src="./assets/images/fr.png" alt="Français"
-                                                                             class="iclflag"
-                                                                             title="Français">&nbsp;<span
-                class="icl_lang_sel_current">Français</span></a></li>
-    </ul>
-</div> -->
-    <link rel="stylesheet" id="js_composer_front-css" href="./assets/styles/js_composer.min.css" type="text/css"
-        media="all">
-    <script type="text/javascript" src="./assets/js/frontend.js"></script>
-    <script type="text/javascript" src="./assets/js/scripts.js"></script>
-    <script type="text/javascript" src="./assets/js/bootstrap.min.js"></script>
-    <script type="text/javascript" src="./assets/js/jquery.easing.min.js"></script>
-    <script type="text/javascript" src="./assets/js/jquery.mousewheel.min.js"></script>
-    <script type="text/javascript" src="./assets/js/jquery.nicescroll.min.js"></script>
-    <script type="text/javascript" src="./assets/js/jquery.nicescroll.plus.js"></script>
-    <script type="text/javascript" src="./assets/js/waypoints.min.js"></script>
-    <script type="text/javascript" src="./assets/js/nivo-lightbox.min.js"></script>
-    <script type="text/javascript" src="./assets/js/jquery.bxslider.min.js"></script>
-    <script type="text/javascript" src="./assets/js/jquery.validate.min.js"></script>
-    <!-- <script type="text/javascript" src="./assets/js/placeholders.jquery.min.js"></script> -->
-    <script type="text/javascript" src="./assets/js/cross-browser.js"></script>
-    <script type="text/javascript" src="./assets/js/main.js"></script>
+  <div class="boucles">
+    <article class="boucle">
+      <p class="boucle__meta"><span class="pr" aria-hidden="true"></span>2025 → …</p>
+      <h3><a href="https://vinyaqui.com">Viny'aqui</a></h3>
+      <p>Plateforme d'œnotourisme durable : elle met en relation les voyageurs et les domaines viticoles bio et nature.</p>
+      <p class="stack">Laravel · Livewire · Stripe</p>
+    </article>
+    <article class="boucle">
+      <p class="boucle__meta"><span class="pr" aria-hidden="true"></span>4 000 œuvres</p>
+      <h3><a href="https://cappiello.fr/catalogue-raisonne-les-oeuvres/">Catalogue raisonné de Leonetto Cappiello</a></h3>
+      <p>Le catalogue en ligne de l'affichiste, avec plus de 4 000 œuvres, et sa diffusion automatisée sur Instagram.</p>
+      <p class="stack">WordPress · Instagram · automatisation</p>
+    </article>
+    <article class="boucle">
+      <p class="boucle__meta"><span class="pr" aria-hidden="true"></span>Kendo</p>
+      <h3><a href="https://github.com/xoco70/kendozone">Kendozone</a></h3>
+      <p>Organisation de tournois de kendo : invitations, gestion des compétiteurs, arbres de compétition paramétrables.</p>
+      <p class="stack">PHP · Laravel · Vue.js · MariaDB</p>
+    </article>
+    <article class="boucle">
+      <p class="boucle__meta"><span class="pr" aria-hidden="true"></span>Open source · 228 ★</p>
+      <h3><a href="https://github.com/xoco70/laravel-tournaments">Laravel Tournaments</a></h3>
+      <p>Paquet Laravel qui génère des arbres de tournoi personnalisables, extrait de Kendozone.</p>
+      <p class="stack">PHP · Laravel</p>
+    </article>
+  </div>
+</section>
 
+<section class="sec" id="refuges" aria-labelledby="h-ref">
+  <h2 class="post" id="h-ref"><span class="gr" aria-hidden="true"></span><span class="post__name">Refuges</span><span class="post__aside">formation · langues · hors écran</span></h2>
 
-    <div id="mg_full_overlay">
-        <div class="mg_item_load">
-            <div class="mg_loader">
-                <div class="mgl_1"></div>
-                <div class="mgl_2"></div>
-                <div class="mgl_3"></div>
-                <div class="mgl_4"></div>
-            </div>
-        </div>
-        <div id="mg_overlay_content"></div>
-        <div id="mg_lb_scroll_helper" class="mg_classic_lb"></div>
+  <div class="refuges">
+    <div>
+      <h3>Formation</h3>
+      <ol class="formation">
+        <li><span>2024</span><p><strong>Bachelor Wine Business Management</strong> Institut régional de sommellerie, Thuir</p></li>
+        <li><span>2023</span><p><strong>Préparation au probatoire d'accompagnateur en moyenne montagne</strong> UCPA, Val Cenis</p></li>
+        <li><span>2017</span><p><strong>AWS Certified Solutions Architect – Associate</strong></p></li>
+        <li><span>2010</span><p><strong>Master 2 Environnement, développement, territoires et sociétés</strong> Muséum national d'Histoire naturelle, Paris</p></li>
+        <li><span>2004</span><p><strong>Diplôme d'ingénieur informatique</strong> ESIEA, Paris</p></li>
+      </ol>
     </div>
-    <div id="mg_full_overlay_wrap" class="mg_classic_lb"></div>
-    <div id="ascrail2000" class="nicescroll-rails"
-        style="width: 7px; z-index: auto; cursor: default; position: fixed; top: 0px; height: 100%; right: 0px; opacity: 0;">
-        <div
-            style="position: relative; top: 0px; float: right; width: 5px; height: 32px; background-color: rgb(0, 0, 0); border: 1px solid rgb(255, 255, 255); background-clip: padding-box; border-radius: 5px;">
-        </div>
+    <div>
+      <h3>Langues</h3>
+      <ul class="langues">
+        <li><strong>Français</strong> langue maternelle</li>
+        <li><strong>Español</strong> bilingue, quinze ans au Mexique</li>
+        <li><strong>English</strong> professionnel, B2+</li>
+        <li><strong>Català</strong> bàsic, a poc a poc</li>
+      </ul>
+      <h3>Hors écran</h3>
+      <ul class="hors">
+        <li><strong>Kendo, 4<sup>e</sup> dan</strong> et iaido</li>
+        <li><strong>Randonnée</strong> GR10 à l'été 2021, Grande Traversée des Alpes à l'été 2022</li>
+        <li><strong>Vin</strong> du Bachelor à Viny'aqui</li>
+        <li><strong>Son jarocho</strong> la musique de Veracruz</li>
+      </ul>
     </div>
-    <div id="ascrail2000-hr" class="nicescroll-rails"
-        style="height: 7px; z-index: auto; position: fixed; left: 0px; width: 100%; bottom: 0px; cursor: default; display: none; opacity: 0;">
-        <div
-            style="position: relative; top: 0px; height: 5px; width: 1277px; background-color: rgb(0, 0, 0); border: 1px solid rgb(255, 255, 255); background-clip: padding-box; border-radius: 5px;">
-        </div>
-    </div>
-    <div id="ascrail2001" class="nicescroll-rails"
-        style="width: 7px; z-index: auto; cursor: default; position: absolute; top: 0px; left: -7px; height: 575px; display: block; opacity: 0;">
-        <div
-            style="position: relative; top: 0px; float: right; width: 5px; height: 539px; background-color: rgb(0, 0, 0); border: 1px solid rgb(255, 255, 255); background-clip: padding-box; border-radius: 5px;">
-        </div>
-    </div>
-    <div id="ascrail2001-hr" class="nicescroll-rails"
-        style="height: 7px; z-index: auto; top: 568px; left: -250px; position: absolute; cursor: default; display: none; width: 243px; opacity: 0;">
-        <div
-            style="position: relative; top: 0px; height: 5px; width: 250px; background-color: rgb(0, 0, 0); border: 1px solid rgb(255, 255, 255); background-clip: padding-box; border-radius: 5px;">
-        </div>
-    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="contact" id="contact">
+  <svg class="pano" viewBox="0 0 1600 260" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+    <path class="pano__far" d="M0 260L0 214 80 208 160 212 240 200 320 204 400 192 470 184 530 170 590 160 650 146 700 128 750 116 800 100 840 90 870 76 895 62 915 48 930 40 945 48 962 58 985 66 1010 80 1040 96 1080 110 1130 126 1190 146 1260 166 1340 184 1420 196 1500 204 1600 208V260z"/>
+    <path class="pano__snow" d="M862 80 870 76 895 62 915 48 930 40 945 48 962 58 985 66 1002 76 986 79 970 72 956 78 941 67 926 74 910 68 894 80 878 82z"/>
+    <path class="pano__mid" d="M0 260L0 236 120 226 240 230 360 218 480 222 600 212 720 220 820 214 940 222 1060 216 1180 224 1300 218 1420 226 1600 222V260z"/>
+    <path class="pano__near" d="M0 260v-22c200-10 400 4 600-4s400 8 600 0 300 10 400 4v22z"/>
+    <g class="pano__label">
+      <line x1="930" y1="32" x2="930" y2="12"/>
+      <text x="942" y="20">Canigó 2784</text>
+    </g>
+  </svg>
+  <div class="contact__inner">
+    <h2>On en parle&nbsp;?</h2>
+    <p><a class="contact__mail" href="mailto:julien@cappiello.fr">julien@cappiello.fr</a></p>
+    <p class="contact__links"><a href="https://github.com/xoco70" rel="me">GitHub</a> <a href="https://www.linkedin.com/in/julien-cappiello-9ba6661" rel="me">LinkedIn</a></p>
+    <p>Perpignan, Pyrénées-Orientales. Télétravail complet, déplacements ponctuels possibles.</p>
+    <p class="contact__small">La carte en haut de page est un relief imaginaire inspiré du massif du Canigó, généré pour ce site. © 2026 Julien Cappiello.</p>
+  </div>
+</footer>
+
 </body>
-
 </html>
