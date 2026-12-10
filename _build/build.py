@@ -99,7 +99,7 @@ PANO = """<svg class="pano" viewBox="0 0 1600 260" preserveAspectRatio="xMidYMax
 
 # Formspree form id (the part after formspree.io/f/). Messages are sent to the
 # address configured on the Formspree side: no email address appears in the page.
-FORMSPREE_ID = ""
+FORMSPREE_ID = "xgkrdzqx"
 
 FORM_TEXT = {
     "fr": dict(name="Nom", email="Email", message="Message", send="Envoyer", sending="Envoi…",

@@ -415,8 +415,20 @@
   </svg>
   <div class="contact__inner">
     <h2>On en parle&nbsp;?</h2>
-    <p class="contact__wait">Le formulaire de contact arrive bientôt. En attendant, écrivez-moi sur LinkedIn.</p>
-    <p><a class="btn btn--gr" href="https://www.linkedin.com/in/julien-cappiello-9ba6661" rel="me">Écrire sur LinkedIn</a></p>
+    <form class="form" action="https://formspree.io/f/xgkrdzqx" method="POST"
+      data-sending="Envoi…" data-ok="Merci, votre message est parti. Je vous réponds vite." data-err="L'envoi a échoué. Réessayez dans un instant, ou écrivez-moi sur LinkedIn.">
+      <input type="hidden" name="_subject" value="Contact via julien.cappiello.fr (fr)">
+      <div class="form__row">
+        <label>Nom<input type="text" name="name" autocomplete="name" required maxlength="120"></label>
+        <label>Email<input type="email" name="email" autocomplete="email" required maxlength="200"></label>
+      </div>
+      <label>Message<textarea name="message" rows="6" required maxlength="5000"></textarea></label>
+      <input class="form__trap" type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <div class="form__foot">
+        <button class="btn btn--gr" type="submit">Envoyer</button>
+        <p class="form__status" role="status" aria-live="polite"></p>
+      </div>
+    </form>
     <p class="contact__links"><a href="https://github.com/xoco70" rel="me">GitHub</a> <a href="https://www.linkedin.com/in/julien-cappiello-9ba6661" rel="me">LinkedIn</a></p>
     <p>Perpignan, Pyrénées-Orientales. Télétravail complet, déplacements ponctuels possibles.</p>
     <p class="contact__small">La carte en haut de page est un relief imaginaire inspiré du massif du Canigó, généré pour ce site. © 2026 Julien Cappiello.</p>
