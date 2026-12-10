@@ -14,6 +14,9 @@ document.querySelectorAll("form.form").forEach((form) => {
         body: new FormData(form),
         headers: { Accept: "application/json" },
       });
+      // 403: Formspree refuses AJAX while reCAPTCHA is on. Fall back to a normal
+      // post, where Formspree shows the captcha on its own page.
+      if (res.status === 403) { form.submit(); return; }
       if (!res.ok) throw new Error(String(res.status));
       form.reset();
       status.textContent = form.dataset.ok;
