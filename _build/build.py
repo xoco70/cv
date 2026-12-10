@@ -117,8 +117,20 @@ FORM_TEXT = {
 }
 
 
+NO_FORM = {
+    "fr": "Le formulaire de contact arrive bientôt. En attendant, écrivez-moi sur LinkedIn.",
+    "en": "The contact form is coming soon. In the meantime, message me on LinkedIn.",
+    "es": "El formulario de contacto llegará pronto. Mientras tanto, escríbeme por LinkedIn.",
+    "ca": "El formulari de contacte arribarà aviat. Mentrestant, escriu-me per LinkedIn.",
+}
+NO_FORM_BTN = {"fr": "Écrire sur LinkedIn", "en": "Message me on LinkedIn", "es": "Escribir por LinkedIn", "ca": "Escriure per LinkedIn"}
+
+
 def contact_form(code):
     t = FORM_TEXT[code]
+    if not FORMSPREE_ID:  # no form id yet: point to LinkedIn instead of a form that cannot send
+        return (f'<p class="contact__wait">{NO_FORM[code]}</p>\n    <p><a class="btn btn--gr" '
+                f'href="https://www.linkedin.com/in/julien-cappiello-9ba6661" rel="me">{NO_FORM_BTN[code]}</a></p>')
     return f"""<form class="form" action="https://formspree.io/f/{FORMSPREE_ID}" method="POST"
       data-sending="{t['sending']}" data-ok="{t['ok']}" data-err="{t['err']}">
       <input type="hidden" name="_subject" value="Contact via julien.cappiello.fr ({code})">
@@ -136,7 +148,7 @@ def contact_form(code):
 
 
 if not FORMSPREE_ID:
-    print("WARNING: FORMSPREE_ID is empty, the contact form will not send.")
+    print("NOTE: FORMSPREE_ID is empty: the footer links to LinkedIn instead of showing the form.")
 
 hreflang = "\n".join(f'<link rel="alternate" hreflang="{c}" href="{SITE}{path}">' for c, path, _, _ in LANGS)
 hreflang += f'\n<link rel="alternate" hreflang="x-default" href="{SITE}/">'

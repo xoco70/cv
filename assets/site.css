@@ -414,3 +414,4 @@ p { margin: 0 0 14px; }
   .lang { grid-area: lang; }
   .form__row { grid-template-columns: 1fr; gap: 0; }
 }
+.contact__wait { font-size: 19px; max-width: 52ch; margin-bottom: 18px; }
