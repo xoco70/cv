@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://julien.cappiello.fr/sitemap.xml

@@ -1,4 +1,5 @@
-"""Build index.html from index.src.html: inject the hero map overlay.
+"""Build index.html (fr) and en/, es/, ca/ from _build/<lang>.src.html: inject the
+hero map overlay, footer panorama, language switcher and hreflang links.
 
 Run gen_map.py first if the terrain changed. Then: python3 _build/build.py
 """
@@ -77,7 +78,89 @@ overlay = f'''<svg class="map__overlay" viewBox="0 0 1600 1000" preserveAspectRa
 </g>
 </svg>'''
 
-src = open(os.path.join(HERE, "index.src.html")).read()
-out = src.replace("<!--MAP_OVERLAY-->", overlay)
-open(os.path.join(ROOT, "index.html"), "w").write(out)
-print("index.html", len(out) // 1024, "KB")
+SITE = "https://julien.cappiello.fr"
+LANGS = [  # code, path, label, nav aria-label
+    ("fr", "/", "FR", "Langue"),
+    ("en", "/en/", "EN", "Language"),
+    ("es", "/es/", "ES", "Idioma"),
+    ("ca", "/ca/", "CA", "Llengua"),
+]
+
+PANO = """<svg class="pano" viewBox="0 0 1600 260" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+    <path class="pano__far" d="M0 260L0 214 80 208 160 212 240 200 320 204 400 192 470 184 530 170 590 160 650 146 700 128 750 116 800 100 840 90 870 76 895 62 915 48 930 40 945 48 962 58 985 66 1010 80 1040 96 1080 110 1130 126 1190 146 1260 166 1340 184 1420 196 1500 204 1600 208V260z"/>
+    <path class="pano__snow" d="M862 80 870 76 895 62 915 48 930 40 945 48 962 58 985 66 1002 76 986 79 970 72 956 78 941 67 926 74 910 68 894 80 878 82z"/>
+    <path class="pano__mid" d="M0 260L0 236 120 226 240 230 360 218 480 222 600 212 720 220 820 214 940 222 1060 216 1180 224 1300 218 1420 226 1600 222V260z"/>
+    <path class="pano__near" d="M0 260v-22c200-10 400 4 600-4s400 8 600 0 300 10 400 4v22z"/>
+    <g class="pano__label">
+      <line x1="930" y1="32" x2="930" y2="12"/>
+      <text x="942" y="20">Canigó 2784</text>
+    </g>
+  </svg>"""
+
+# Formspree form id (the part after formspree.io/f/). Messages are sent to the
+# address configured on the Formspree side: no email address appears in the page.
+FORMSPREE_ID = ""
+
+FORM_TEXT = {
+    "fr": dict(name="Nom", email="Email", message="Message", send="Envoyer", sending="Envoi…",
+               ok="Merci, votre message est parti. Je vous réponds vite.",
+               err="L'envoi a échoué. Réessayez dans un instant, ou écrivez-moi sur LinkedIn."),
+    "en": dict(name="Name", email="Email", message="Message", send="Send", sending="Sending…",
+               ok="Thank you, your message is on its way. I will get back to you soon.",
+               err="Sending failed. Please try again in a moment, or message me on LinkedIn."),
+    "es": dict(name="Nombre", email="Correo electrónico", message="Mensaje", send="Enviar", sending="Enviando…",
+               ok="Gracias, tu mensaje se ha enviado. Te respondo pronto.",
+               err="No se pudo enviar. Inténtalo de nuevo en un momento o escríbeme por LinkedIn."),
+    "ca": dict(name="Nom", email="Correu electrònic", message="Missatge", send="Envia", sending="S'està enviant…",
+               ok="Gràcies, el missatge s'ha enviat. Et respondré aviat.",
+               err="No s'ha pogut enviar. Torna-ho a provar d'aquí a una estona o escriu-me per LinkedIn."),
+}
+
+
+def contact_form(code):
+    t = FORM_TEXT[code]
+    return f"""<form class="form" action="https://formspree.io/f/{FORMSPREE_ID}" method="POST"
+      data-sending="{t['sending']}" data-ok="{t['ok']}" data-err="{t['err']}">
+      <input type="hidden" name="_subject" value="Contact via julien.cappiello.fr ({code})">
+      <div class="form__row">
+        <label>{t['name']}<input type="text" name="name" autocomplete="name" required maxlength="120"></label>
+        <label>{t['email']}<input type="email" name="email" autocomplete="email" required maxlength="200"></label>
+      </div>
+      <label>{t['message']}<textarea name="message" rows="6" required maxlength="5000"></textarea></label>
+      <input class="form__trap" type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <div class="form__foot">
+        <button class="btn btn--gr" type="submit">{t['send']}</button>
+        <p class="form__status" role="status" aria-live="polite"></p>
+      </div>
+    </form>"""
+
+
+if not FORMSPREE_ID:
+    print("WARNING: FORMSPREE_ID is empty, the contact form will not send.")
+
+hreflang = "\n".join(f'<link rel="alternate" hreflang="{c}" href="{SITE}{path}">' for c, path, _, _ in LANGS)
+hreflang += f'\n<link rel="alternate" hreflang="x-default" href="{SITE}/">'
+
+for code, path, _, aria in LANGS:
+    links = "".join(
+        f'<a href="{p}" lang="{c}" hreflang="{c}"' + (' aria-current="page"' if c == code else "") + f">{lab}</a>"
+        for c, p, lab, _ in LANGS
+    )
+    langnav = f'<nav class="lang" aria-label="{aria}">{links}</nav>'
+    src = open(os.path.join(HERE, f"{code}.src.html")).read()
+    out = (src.replace("<!--MAP_OVERLAY-->", overlay).replace("<!--HREFLANG-->", hreflang)
+              .replace("<!--LANGNAV-->", langnav).replace("<!--PANO-->", PANO)
+              .replace("<!--CONTACT_FORM-->", contact_form(code)))
+    assert "julien@cappiello.fr" not in out, f"plain email left in {code}"
+    assert "<!--" not in out, f"placeholder left in {code}"
+    dest = os.path.join(ROOT, path.strip("/"), "index.html") if path != "/" else os.path.join(ROOT, "index.html")
+    os.makedirs(os.path.dirname(dest), exist_ok=True)
+    open(dest, "w").write(out)
+    print(dest.replace(ROOT + "/", ""), len(out) // 1024, "KB")
+
+alts = "".join(f'<xhtml:link rel="alternate" hreflang="{c}" href="{SITE}{p}"/>' for c, p, _, _ in LANGS)
+urls = "".join(f"<url><loc>{SITE}{p}</loc>{alts}</url>" for _, p, _, _ in LANGS)
+open(os.path.join(ROOT, "sitemap.xml"), "w").write(
+    '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" '
+    f'xmlns:xhtml="http://www.w3.org/1999/xhtml">{urls}</urlset>\n')
+open(os.path.join(ROOT, "robots.txt"), "w").write(f"User-agent: *\nAllow: /\nSitemap: {SITE}/sitemap.xml\n")
